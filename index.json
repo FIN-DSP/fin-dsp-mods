@@ -1,0 +1,1407 @@
+{
+ "library": "FIN-DSP MOD Radio starter set",
+ "license_note": "All tracks Public Domain per their Mod Archive pages; composers credited.",
+ "updated": "2026-12-11",
+ "tracks": [
+  {
+   "file": "8bit_castle.mod",
+   "title": "8-bit Castle",
+   "artist": "JAM",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=195782",
+   "modarchive_id": 195782,
+   "size": 58612
+  },
+  {
+   "file": "absolu.mod",
+   "title": "absolute xtc",
+   "artist": "m0d",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=32703",
+   "modarchive_id": 32703,
+   "size": 316336
+  },
+  {
+   "file": "allsort.mod",
+   "title": "allsorts!",
+   "artist": "m0d",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=33325",
+   "modarchive_id": 33325,
+   "size": 149368
+  },
+  {
+   "file": "a_winter_kiss.xm",
+   "title": "A Winter Kiss",
+   "artist": "Drozerix",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=174546",
+   "modarchive_id": 174546,
+   "size": 145430
+  },
+  {
+   "file": "aeolus.xm",
+   "title": "AEOLUS",
+   "artist": "JAM",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=177398",
+   "modarchive_id": 177398,
+   "size": 249707
+  },
+  {
+   "file": "4_rndd!.xm",
+   "title": "4_RNDD!",
+   "artist": "Drozerix",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=172898",
+   "modarchive_id": 172898,
+   "size": 40062
+  },
+  {
+   "file": "beyond_-_applefeelings.s3m",
+   "title": "Apple feelings",
+   "artist": "Beyond",
+   "format": "s3m",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=181303",
+   "modarchive_id": 181303,
+   "size": 970560
+  },
+  {
+   "file": "tr-simpsons.s3m",
+   "title": "The Simpsons theme",
+   "artist": "SoDa7",
+   "format": "s3m",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=63962",
+   "modarchive_id": 63962,
+   "size": 355088
+  },
+  {
+   "file": "tr-solarwar.s3m",
+   "title": "SolarWars - IntroTune",
+   "artist": "SoDa7",
+   "format": "s3m",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=63964",
+   "modarchive_id": 63964,
+   "size": 61360
+  },
+  {
+   "file": "2100_a_tale.it",
+   "title": "2100: A tale",
+   "artist": "Beyond",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=171974",
+   "modarchive_id": 171974,
+   "size": 5903437
+  },
+  {
+   "file": "atari_echo.it",
+   "title": "atari_echo",
+   "artist": "NEPTUNIUM237",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=209233",
+   "modarchive_id": 209233,
+   "size": 637237
+  },
+  {
+   "file": "82730-dawn.it",
+   "title": "Dawn",
+   "artist": "Beyond",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=167795",
+   "modarchive_id": 167795,
+   "size": 720081
+  },
+  {
+   "file": "Beyond/research.s3m",
+   "title": "Research",
+   "artist": "Beyond",
+   "format": "s3m",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=172852",
+   "modarchive_id": 172852,
+   "size": 1742288
+  },
+  {
+   "file": "JAM/roadkiller.dbm",
+   "title": "RoadKiller",
+   "artist": "JAM",
+   "format": "dbm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=178280",
+   "modarchive_id": 178280,
+   "size": 168800
+  },
+  {
+   "file": "JAM/sandtraveller.dbm",
+   "title": "+++ sandtraveller +++",
+   "artist": "JAM",
+   "format": "dbm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=178281",
+   "modarchive_id": 178281,
+   "size": 229170
+  },
+  {
+   "file": "Beyond/beyond_-_cheap.mptm",
+   "title": "Cheap music",
+   "artist": "Beyond",
+   "format": "mptm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=181138",
+   "modarchive_id": 181138,
+   "size": 180487
+  },
+  {
+   "file": "DogesArePros/battle_against_a_rock.mptm",
+   "title": "battle against a rock",
+   "artist": "DogesArePros",
+   "format": "mptm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=210559",
+   "modarchive_id": 210559,
+   "size": 249359
+  },
+  {
+   "file": "DogesArePros/shooting_stars.mptm",
+   "title": "shooting stars",
+   "artist": "DogesArePros",
+   "format": "mptm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=210868",
+   "modarchive_id": 210868,
+   "size": 203056
+  },
+  {
+   "file": "DogesArePros/sweet_dreams.mptm",
+   "title": "sweet dreams",
+   "artist": "DogesArePros",
+   "format": "mptm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=210490",
+   "modarchive_id": 210490,
+   "size": 72552
+  },
+  {
+   "file": "Noxw/n_nonotes.mptm",
+   "title": "no notes required",
+   "artist": "Noxw",
+   "format": "mptm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=212642",
+   "modarchive_id": 212642,
+   "size": 66124
+  },
+  {
+   "file": "TheNextElectron/thenextelectron_-_basement_theme.mptm",
+   "title": "thenextelectron_-_basement_theme.mptm",
+   "artist": "TheNextElectron",
+   "format": "mptm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=191320",
+   "modarchive_id": 191320,
+   "size": 87084
+  },
+  {
+   "file": "Beyond/thrones.mod",
+   "title": "Thrones",
+   "artist": "Beyond",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=172293",
+   "modarchive_id": 172293,
+   "size": 658860
+  },
+  {
+   "file": "JAM/10kdub.mod",
+   "title": "10k Reggae Dub",
+   "artist": "JAM",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=201827",
+   "modarchive_id": 201827,
+   "size": 10166
+  },
+  {
+   "file": "Kupororeal/rexywood_-_momhometown.mod",
+   "title": "Mom&#039;s Hometown",
+   "artist": "Kupororeal",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=184799",
+   "modarchive_id": 184799,
+   "size": 72878
+  },
+  {
+   "file": "m0d/musix-icecream-vince.mod",
+   "title": "vince mix",
+   "artist": "m0d",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=53285",
+   "modarchive_id": 53285,
+   "size": 519858
+  },
+  {
+   "file": "m0d/musix-kids.mod",
+   "title": "kids",
+   "artist": "m0d",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=53288",
+   "modarchive_id": 53288,
+   "size": 784310
+  },
+  {
+   "file": "m0d/musix-omg-plz-help.mod",
+   "title": "musix-1234",
+   "artist": "m0d",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=53296",
+   "modarchive_id": 53296,
+   "size": 158480
+  },
+  {
+   "file": "m0d/musix-pleasant.mod",
+   "title": "pleasant2",
+   "artist": "m0d",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=53299",
+   "modarchive_id": 53299,
+   "size": 359806
+  },
+  {
+   "file": "m0d/musix-pointless.mod",
+   "title": "pointless",
+   "artist": "m0d",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=53301",
+   "modarchive_id": 53301,
+   "size": 148556
+  },
+  {
+   "file": "m0d/musix-retrospective.mod",
+   "title": "retrospective",
+   "artist": "m0d",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=65133",
+   "modarchive_id": 65133,
+   "size": 109578
+  },
+  {
+   "file": "SharpObjects/sharp_objects_-_tim_burton_is_a_hack.mod",
+   "title": "sharp_objects_-_tim_burton_is_a_hack.mod",
+   "artist": "SharpObjects",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=195325",
+   "modarchive_id": 195325,
+   "size": 1623456
+  },
+  {
+   "file": "SharpObjects/sharp_objects_hold_batman_forever.mod",
+   "title": "sharp_objects_hold_batman_forever.mod",
+   "artist": "SharpObjects",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=196631",
+   "modarchive_id": 196631,
+   "size": 1632448
+  },
+  {
+   "file": "SharpObjects/sharp_objects_insideoutside.mod",
+   "title": "insideoutsidest",
+   "artist": "SharpObjects",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=196630",
+   "modarchive_id": 196630,
+   "size": 613722
+  },
+  {
+   "file": "speedyblupi/rainbow_factory_simplified.mod",
+   "title": "Rainbow factory simp",
+   "artist": "speedyblupi",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=176882",
+   "modarchive_id": 176882,
+   "size": 148414
+  },
+  {
+   "file": "Stranger/stranger_-_run.mod",
+   "title": "stranger_-_run.mod",
+   "artist": "Stranger",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=177387",
+   "modarchive_id": 177387,
+   "size": 31770
+  },
+  {
+   "file": "c512w/no-space.xm",
+   "title": "Can&#039;t Into Space",
+   "artist": "c512w",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=208430",
+   "modarchive_id": 208430,
+   "size": 96623
+  },
+  {
+   "file": "D322MW/nbns_built_for_flying.xm",
+   "title": "nbns-builtforflying",
+   "artist": "D322MW",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190492",
+   "modarchive_id": 190492,
+   "size": 651059
+  },
+  {
+   "file": "Dark Rat/super_chicken.xm",
+   "title": "Super Chicken",
+   "artist": "Dark Rat",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=163432",
+   "modarchive_id": 163432,
+   "size": 7787
+  },
+  {
+   "file": "Drozerix/ambient_starfield.xm",
+   "title": "Ambient Starfield",
+   "artist": "Drozerix",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=174160",
+   "modarchive_id": 174160,
+   "size": 76939
+  },
+  {
+   "file": "Drozerix/augmented_emotions.xm",
+   "title": "Augmented_Emotions",
+   "artist": "Drozerix",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=172184",
+   "modarchive_id": 172184,
+   "size": 76504
+  },
+  {
+   "file": "Drozerix/necromancers_castle.xm",
+   "title": "Necromancer&#039;s_Castle",
+   "artist": "Drozerix",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=172786",
+   "modarchive_id": 172786,
+   "size": 37332
+  },
+  {
+   "file": "Drozerix/nerve_intro.xm",
+   "title": "Nerve_intro",
+   "artist": "Drozerix",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=173081",
+   "modarchive_id": 173081,
+   "size": 20843
+  },
+  {
+   "file": "Drozerix/nerve_intro2.xm",
+   "title": "Nerve_2.00",
+   "artist": "Drozerix",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=173082",
+   "modarchive_id": 173082,
+   "size": 29856
+  },
+  {
+   "file": "Drozerix/october_chip.xm",
+   "title": "October_Chip",
+   "artist": "Drozerix",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=173084",
+   "modarchive_id": 173084,
+   "size": 25822
+  },
+  {
+   "file": "JAM/81691-past.xm",
+   "title": "Past never come back",
+   "artist": "JAM",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=166536",
+   "modarchive_id": 166536,
+   "size": 55397
+  },
+  {
+   "file": "JAM/alejadeszczu-fixed.xm",
+   "title": "Aleja Deszczu",
+   "artist": "JAM",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=168868",
+   "modarchive_id": 168868,
+   "size": 347318
+  },
+  {
+   "file": "JAM/amanitadream.xm",
+   "title": "Amanita Dream",
+   "artist": "JAM",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=168822",
+   "modarchive_id": 168822,
+   "size": 99164
+  },
+  {
+   "file": "Kokesz/natural.xm",
+   "title": "natural_vision",
+   "artist": "Kokesz",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=174357",
+   "modarchive_id": 174357,
+   "size": 312668
+  },
+  {
+   "file": "Kokesz/take_my_love.xm",
+   "title": "take_my_love.xm",
+   "artist": "Kokesz",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=174360",
+   "modarchive_id": 174360,
+   "size": 1217824
+  },
+  {
+   "file": "New Plum Order/npo_-_controlled_anarchy.xm",
+   "title": "Controlled Anarchy",
+   "artist": "New Plum Order",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=173441",
+   "modarchive_id": 173441,
+   "size": 25726
+  },
+  {
+   "file": "Plan Beanie/my_neighbors_kid_is_an_internet_addict.xm",
+   "title": "my_neighbors_kid_is_an_internet_addict.xm",
+   "artist": "Plan Beanie",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=193978",
+   "modarchive_id": 193978,
+   "size": 6414784
+  },
+  {
+   "file": "RepellantMold/rm_-_z1postchaos.xm",
+   "title": "Z1: Post Chaos",
+   "artist": "RepellantMold",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=192199",
+   "modarchive_id": 192199,
+   "size": 16191
+  },
+  {
+   "file": "Beyond/82730-exit.it",
+   "title": "Exit",
+   "artist": "Beyond",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=167931",
+   "modarchive_id": 167931,
+   "size": 1016763
+  },
+  {
+   "file": "Beyond/82730-sunshine.it",
+   "title": "Cloudy sunshine",
+   "artist": "Beyond",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=167848",
+   "modarchive_id": 167848,
+   "size": 950618
+  },
+  {
+   "file": "Beyond/act_or_die.it",
+   "title": "CE - The panic area",
+   "artist": "Beyond",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=167932",
+   "modarchive_id": 167932,
+   "size": 1506263
+  },
+  {
+   "file": "Beyond/alonely.it",
+   "title": "Alonely",
+   "artist": "Beyond",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=172186",
+   "modarchive_id": 172186,
+   "size": 4327
+  },
+  {
+   "file": "Beyond/amidreaming.it",
+   "title": "Am I dreaming?",
+   "artist": "Beyond",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=173039",
+   "modarchive_id": 173039,
+   "size": 913404
+  },
+  {
+   "file": "christofori/pandora.it",
+   "title": "Pandora&#039;s Box",
+   "artist": "christofori",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=53089",
+   "modarchive_id": 53089,
+   "size": 1812283
+  },
+  {
+   "file": "christofori/ssmodula2.it",
+   "title": "S.S. Modula Two",
+   "artist": "christofori",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=58860",
+   "modarchive_id": 58860,
+   "size": 5232586
+  },
+  {
+   "file": "christofori/ssmodula3.it",
+   "title": "S.S. Modula Three",
+   "artist": "christofori",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=58866",
+   "modarchive_id": 58866,
+   "size": 5022009
+  },
+  {
+   "file": "christofori/synth_c_ssmodula1.it",
+   "title": "S.S. Modula One",
+   "artist": "christofori",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=62756",
+   "modarchive_id": 62756,
+   "size": 5139806
+  },
+  {
+   "file": "christofori/technicolor_combustion.it",
+   "title": "Technicolor Combustion",
+   "artist": "christofori",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=59744",
+   "modarchive_id": 59744,
+   "size": 4840442
+  },
+  {
+   "file": "christofori/thcmd.it",
+   "title": "ThunderHawk Command",
+   "artist": "christofori",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=60834",
+   "modarchive_id": 60834,
+   "size": 1289966
+  },
+  {
+   "file": "Dot Matrix Girl/ravancloak_small_minds.it",
+   "title": "ravancloak_small_minds.it",
+   "artist": "Dot Matrix Girl",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=192435",
+   "modarchive_id": 192435,
+   "size": 10417
+  },
+  {
+   "file": "Dot Matrix Girl/ravancloak_the_council_of_meows_will_judge_your_crimes.it",
+   "title": "ravancloak_the_council_of_meows_will_judge_your_crimes.it",
+   "artist": "Dot Matrix Girl",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=192434",
+   "modarchive_id": 192434,
+   "size": 4993262
+  },
+  {
+   "file": "NEPTUNIUM237/1kb.it",
+   "title": "1KB",
+   "artist": "NEPTUNIUM237",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=211479",
+   "modarchive_id": 211479,
+   "size": 982
+  },
+  {
+   "file": "NEPTUNIUM237/2_trash_2_track.it",
+   "title": "2_TRASH_2_TRACK",
+   "artist": "NEPTUNIUM237",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=211088",
+   "modarchive_id": 211088,
+   "size": 515981
+  },
+  {
+   "file": "NEPTUNIUM237/neptunium237_-_stars.it",
+   "title": "stars",
+   "artist": "NEPTUNIUM237",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=213283",
+   "modarchive_id": 213283,
+   "size": 35026
+  },
+  {
+   "file": "NEPTUNIUM237/piano_channel.it",
+   "title": "piano_channel",
+   "artist": "NEPTUNIUM237",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=209234",
+   "modarchive_id": 209234,
+   "size": 575907
+  },
+  {
+   "file": "NEPTUNIUM237/tix0.it",
+   "title": "TIXO",
+   "artist": "NEPTUNIUM237",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=208927",
+   "modarchive_id": 208927,
+   "size": 113120
+  },
+  {
+   "file": "NEPTUNIUM237/voyager_interstellar.it",
+   "title": "voyager_interstellar",
+   "artist": "NEPTUNIUM237",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=209583",
+   "modarchive_id": 209583,
+   "size": 6362724
+  },
+  {
+   "file": "Powerack/pms_are1.it",
+   "title": "PMS: Romantic Area (L)",
+   "artist": "Powerack",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=162054",
+   "modarchive_id": 162054,
+   "size": 111645
+  },
+  {
+   "file": "Powerack/pms_hypr.it",
+   "title": "PMS: Hypno_Projector",
+   "artist": "Powerack",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=65168",
+   "modarchive_id": 65168,
+   "size": 540590
+  },
+  {
+   "file": "Powerack/pms_yohc.it",
+   "title": "pms_yohc.it",
+   "artist": "Powerack",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=55656",
+   "modarchive_id": 55656,
+   "size": 758767
+  },
+  {
+   "file": "SoDa7/nesulos.it",
+   "title": "Nebulos NES",
+   "artist": "SoDa7",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=50010",
+   "modarchive_id": 50010,
+   "size": 47882
+  },
+  {
+   "file": "SoDa7/v8bnes.it",
+   "title": "V8bNES",
+   "artist": "SoDa7",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=59061",
+   "modarchive_id": 59061,
+   "size": 24608
+  },
+  {
+   "file": "K. Jose/kj_jose_-_a_new_frontend.s3m",
+   "title": "A New Frontend",
+   "artist": "K. Jose",
+   "format": "s3m",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=178540",
+   "modarchive_id": 178540,
+   "size": 18336
+  },
+  {
+   "file": "Katie Cadet/kc-techrockloop.s3m",
+   "title": "kc-techrockloop",
+   "artist": "Katie Cadet",
+   "format": "s3m",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=175418",
+   "modarchive_id": 175418,
+   "size": 69648
+  },
+  {
+   "file": "Katie Cadet/miafan2010_-_speed_chip.s3m",
+   "title": "SpeedChip",
+   "artist": "Katie Cadet",
+   "format": "s3m",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=172462",
+   "modarchive_id": 172462,
+   "size": 7952
+  },
+  {
+   "file": "Digital Beat/hit.mod",
+   "title": "HIT THE CHEEK",
+   "artist": "Digital Beat",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=173931",
+   "modarchive_id": 173931,
+   "size": 240098
+  },
+  {
+   "file": "GPprj/goa_phantasm_-_lsd.mod",
+   "title": "untitled",
+   "artist": "GPprj",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=169982",
+   "modarchive_id": 169982,
+   "size": 2390318
+  },
+  {
+   "file": "Katie Cadet/kc-dancinonamiga.mod",
+   "title": "DancinOnAmiga-KC-",
+   "artist": "Katie Cadet",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=175731",
+   "modarchive_id": 175731,
+   "size": 43888
+  },
+  {
+   "file": "aw24/markus6166_-_electronic_1-off.xm",
+   "title": "electronic 1-off",
+   "artist": "aw24",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=192058",
+   "modarchive_id": 192058,
+   "size": 48789
+  },
+  {
+   "file": "FunnyMan/brasstheme.xm",
+   "title": "buenalavista",
+   "artist": "FunnyMan",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=212236",
+   "modarchive_id": 212236,
+   "size": 127046
+  },
+  {
+   "file": "Katie Cadet/katiecadet-deepwaves.xm",
+   "title": "Deep Waves",
+   "artist": "Katie Cadet",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=174991",
+   "modarchive_id": 174991,
+   "size": 289213
+  },
+  {
+   "file": "Katie Cadet/kc-basslinetech.xm",
+   "title": "Bassline Techno",
+   "artist": "Katie Cadet",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=175335",
+   "modarchive_id": 175335,
+   "size": 31620
+  },
+  {
+   "file": "Katie Cadet/kc-basslinetechhqedit.xm",
+   "title": "BasslineTechno(HQ)",
+   "artist": "Katie Cadet",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=175396",
+   "modarchive_id": 175396,
+   "size": 180379
+  },
+  {
+   "file": "kopra/kopra76.xm",
+   "title": "kopra76.xm",
+   "artist": "kopra",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=112528",
+   "modarchive_id": 112528,
+   "size": 1044590
+  },
+  {
+   "file": "m3rl0cksh0lm3s/murloc013_-_ninja_gaiden_act_4-2.xm",
+   "title": "ninjagaidenact4-2",
+   "artist": "m3rl0cksh0lm3s",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=212162",
+   "modarchive_id": 212162,
+   "size": 30009
+  },
+  {
+   "file": "Mr. Silverware/mr_silverware_-_spelunker_nes_cover.xm",
+   "title": "spelunker nes cover",
+   "artist": "Mr. Silverware",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190840",
+   "modarchive_id": 190840,
+   "size": 58225
+  },
+  {
+   "file": "neurosys/bitshift.xm",
+   "title": "neurosys",
+   "artist": "neurosys",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=166135",
+   "modarchive_id": 166135,
+   "size": 8255
+  },
+  {
+   "file": "neurosys/greenochrome.xm",
+   "title": "greenochrome.xm",
+   "artist": "neurosys",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=169132",
+   "modarchive_id": 169132,
+   "size": 87614
+  },
+  {
+   "file": "Zilly Mike/mega_destruction.xm",
+   "title": "Mega Destruction",
+   "artist": "Zilly Mike",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=50252",
+   "modarchive_id": 50252,
+   "size": 235266
+  },
+  {
+   "file": "elPatrixF/evolutionloop.it",
+   "title": "Evolution -loop- by Patri",
+   "artist": "elPatrixF",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=161402",
+   "modarchive_id": 161402,
+   "size": 320972
+  },
+  {
+   "file": "Eponasoft/knight_of_fire_-_soul_chill.it",
+   "title": "soul chill",
+   "artist": "Eponasoft",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=165622",
+   "modarchive_id": 165622,
+   "size": 1092733
+  },
+  {
+   "file": "FunnyMan/chipdisko2.it",
+   "title": "LEVEL2",
+   "artist": "FunnyMan",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=211243",
+   "modarchive_id": 211243,
+   "size": 137272
+  },
+  {
+   "file": "GeorgeDoesStuff/george_keiper_-_better_off_alone.it",
+   "title": "Better Off Alone",
+   "artist": "GeorgeDoesStuff",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=192266",
+   "modarchive_id": 192266,
+   "size": 154563
+  },
+  {
+   "file": "K. Jose/kj_jose_-_chipversion_farmerindell.it",
+   "title": "chipversion FarmerInDell",
+   "artist": "K. Jose",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=176707",
+   "modarchive_id": 176707,
+   "size": 3992
+  },
+  {
+   "file": "K. Jose/module36.it",
+   "title": "Under Warfare",
+   "artist": "K. Jose",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=176447",
+   "modarchive_id": 176447,
+   "size": 1637233
+  },
+  {
+   "file": "K. Jose/module48.it",
+   "title": "Digital Readout",
+   "artist": "K. Jose",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=176445",
+   "modarchive_id": 176445,
+   "size": 1811433
+  },
+  {
+   "file": "lbitp/jazzrabbit-risen.it",
+   "title": "Risen",
+   "artist": "lbitp",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=178361",
+   "modarchive_id": 178361,
+   "size": 43142
+  },
+  {
+   "file": "Beyond/beyond_-_remix.mod",
+   "title": "untitled",
+   "artist": "Beyond",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=171888",
+   "modarchive_id": 171888,
+   "size": 108224
+  },
+  {
+   "file": "Drozerix/drozerix_-_ai_renaissance.mod",
+   "title": "AI Renaissance",
+   "artist": "Drozerix",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=200847",
+   "modarchive_id": 200847,
+   "size": 99752
+  },
+  {
+   "file": "Drozerix/drozerix_-_air_ride.mod",
+   "title": "Air Ride",
+   "artist": "Drozerix",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=213325",
+   "modarchive_id": 213325,
+   "size": 258716
+  },
+  {
+   "file": "Drozerix/drozerix_-_may_is_4_her.mod",
+   "title": "May is 4 Her",
+   "artist": "Drozerix",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=197296",
+   "modarchive_id": 197296,
+   "size": 106190
+  },
+  {
+   "file": "Drozerix/drozerix_-_neon_techno.mod",
+   "title": "Neon Techno",
+   "artist": "Drozerix",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=178172",
+   "modarchive_id": 178172,
+   "size": 61072
+  },
+  {
+   "file": "Drozerix/drozerix_-_silicon_dancer.mod",
+   "title": "Silicon Dancer",
+   "artist": "Drozerix",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=209692",
+   "modarchive_id": 209692,
+   "size": 259062
+  },
+  {
+   "file": "Drozerix/drozerix_-_stardust_jam.mod",
+   "title": "Stardust Jam",
+   "artist": "Drozerix",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=201039",
+   "modarchive_id": 201039,
+   "size": 261290
+  },
+  {
+   "file": "JAM/jam_-_heatwave_cruise.mod",
+   "title": "heatwave cruise",
+   "artist": "JAM",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=208535",
+   "modarchive_id": 208535,
+   "size": 46414
+  },
+  {
+   "file": "JAM/jam_-_highway_encounter.mod",
+   "title": "Highway Encounter",
+   "artist": "JAM",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=211660",
+   "modarchive_id": 211660,
+   "size": 60534
+  },
+  {
+   "file": "JAM/jam_-_latenightcoffee.mod",
+   "title": "late night coffee",
+   "artist": "JAM",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=208532",
+   "modarchive_id": 208532,
+   "size": 125406
+  },
+  {
+   "file": "JAM/jam_-_xlr8.mod",
+   "title": "XLR8",
+   "artist": "JAM",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=205968",
+   "modarchive_id": 205968,
+   "size": 47302
+  },
+  {
+   "file": "JAM/loituma.mod",
+   "title": "Ievan Polkka",
+   "artist": "JAM",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=195783",
+   "modarchive_id": 195783,
+   "size": 64756
+  },
+  {
+   "file": "m0d/em2.mod",
+   "title": "everone go m21",
+   "artist": "m0d",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=41778",
+   "modarchive_id": 41778,
+   "size": 500416
+  },
+  {
+   "file": "m0d/modmon.mod",
+   "title": "happy",
+   "artist": "m0d",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=52296",
+   "modarchive_id": 52296,
+   "size": 316448
+  },
+  {
+   "file": "m0d/music-jump.mod",
+   "title": "lets jump &lt;a little",
+   "artist": "m0d",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=53213",
+   "modarchive_id": 53213,
+   "size": 114148
+  },
+  {
+   "file": "m0d/musix-after.mod",
+   "title": "spo",
+   "artist": "m0d",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=53261",
+   "modarchive_id": 53261,
+   "size": 159632
+  },
+  {
+   "file": "m0d/musix-aj.mod",
+   "title": "spare-a-j",
+   "artist": "m0d",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=53265",
+   "modarchive_id": 53265,
+   "size": 115560
+  },
+  {
+   "file": "m0d/musix-burp.mod",
+   "title": "funny tune ((grt))",
+   "artist": "m0d",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=53271",
+   "modarchive_id": 53271,
+   "size": 788176
+  },
+  {
+   "file": "SoDa7/cancan.mod",
+   "title": "Can Can",
+   "artist": "SoDa7",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=35056",
+   "modarchive_id": 35056,
+   "size": 91408
+  },
+  {
+   "file": "Beyond/ekorren_almostgone.xm",
+   "title": "Almost gone",
+   "artist": "Beyond",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=176185",
+   "modarchive_id": 176185,
+   "size": 143338
+  },
+  {
+   "file": "JAM/borneofunction.xm",
+   "title": "borneofunction.xm",
+   "artist": "JAM",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=193717",
+   "modarchive_id": 193717,
+   "size": 2019405
+  },
+  {
+   "file": "Plan Beanie/getting_hit_by_a_car_in_a_lidl_parking_lot_like.xm",
+   "title": "getting_hit_by_a_car_in_a_lidl_parking_lot_like.xm",
+   "artist": "Plan Beanie",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=197307",
+   "modarchive_id": 197307,
+   "size": 4549327
+  },
+  {
+   "file": "Beyond/beyond_-_myjoy.it",
+   "title": "My joy",
+   "artist": "Beyond",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=215359",
+   "modarchive_id": 215359,
+   "size": 47446
+  },
+  {
+   "file": "Beyond/beyond_-_mylife.it",
+   "title": "My life",
+   "artist": "Beyond",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=212915",
+   "modarchive_id": 212915,
+   "size": 38922
+  },
+  {
+   "file": "Beyond/beyond_-_mysoul.it",
+   "title": "My soul",
+   "artist": "Beyond",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=212929",
+   "modarchive_id": 212929,
+   "size": 85876
+  },
+  {
+   "file": "Beyond/beyond_-_mysterious.it",
+   "title": "Mysterious",
+   "artist": "Beyond",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=212885",
+   "modarchive_id": 212885,
+   "size": 47661
+  },
+  {
+   "file": "Beyond/beyond_-_mystery.it",
+   "title": "Mystery",
+   "artist": "Beyond",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=215956",
+   "modarchive_id": 215956,
+   "size": 184996
+  },
+  {
+   "file": "Beyond/beyond_-_mystic.it",
+   "title": "Mystic",
+   "artist": "Beyond",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=177037",
+   "modarchive_id": 177037,
+   "size": 201892
+  },
+  {
+   "file": "christofori/christodream.it",
+   "title": "Christofori&#039;s Dream",
+   "artist": "christofori",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=37053",
+   "modarchive_id": 37053,
+   "size": 4452058
+  },
+  {
+   "file": "christofori/fb-cueball.it",
+   "title": "Cue Ball",
+   "artist": "christofori",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=41534",
+   "modarchive_id": 41534,
+   "size": 1373997
+  },
+  {
+   "file": "christofori/fb-drunkmonkey.it",
+   "title": "The Drunken Monkey",
+   "artist": "christofori",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=41544",
+   "modarchive_id": 41544,
+   "size": 1270269
+  },
+  {
+   "file": "christofori/fb-midnightcry.it",
+   "title": "The Midnight Cry",
+   "artist": "christofori",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=41550",
+   "modarchive_id": 41550,
+   "size": 1939495
+  },
+  {
+   "file": "christofori/fb-moonwalker.it",
+   "title": "Moon Walker",
+   "artist": "christofori",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=41554",
+   "modarchive_id": 41554,
+   "size": 4822748
+  },
+  {
+   "file": "NEPTUNIUM237/deprecated_file.it",
+   "title": "DEPRECATED_FILE",
+   "artist": "NEPTUNIUM237",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=208931",
+   "modarchive_id": 208931,
+   "size": 62077
+  },
+  {
+   "file": "NEPTUNIUM237/initial_effect.it",
+   "title": "Initial_effect",
+   "artist": "NEPTUNIUM237",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=211436",
+   "modarchive_id": 211436,
+   "size": 151976
+  },
+  {
+   "file": "SoDa7/cristalh16remix.it",
+   "title": "Crystalhammer - Remix",
+   "artist": "SoDa7",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=39723",
+   "modarchive_id": 39723,
+   "size": 291880
+  },
+  {
+   "file": "SoDa7/dasultim.it",
+   "title": "chip ultimatum",
+   "artist": "SoDa7",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=36361",
+   "modarchive_id": 36361,
+   "size": 60626
+  },
+  {
+   "file": "TheNextElectron/electron_city.it",
+   "title": "Electron City",
+   "artist": "TheNextElectron",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=191718",
+   "modarchive_id": 191718,
+   "size": 1125054
+  },
+  {
+   "file": "christofori/dancequeen.it",
+   "title": "Dancing Queen (remake)",
+   "artist": "christofori",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=35956",
+   "modarchive_id": 35956,
+   "size": 768906
+  }
+ ]
+}
