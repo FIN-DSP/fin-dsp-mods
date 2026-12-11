@@ -1,0 +1,127 @@
+{
+ "library": "FIN-DSP MOD Radio starter set",
+ "license_note": "All tracks Public Domain per their Mod Archive pages; composers credited.",
+ "updated": "2026-12-11",
+ "tracks": [
+  {
+   "file": "8bit_castle.mod",
+   "title": "8-bit Castle",
+   "artist": "JAM",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=195782",
+   "modarchive_id": 195782,
+   "size": 58612
+  },
+  {
+   "file": "absolu.mod",
+   "title": "absolute xtc",
+   "artist": "m0d",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=32703",
+   "modarchive_id": 32703,
+   "size": 316336
+  },
+  {
+   "file": "allsort.mod",
+   "title": "allsorts!",
+   "artist": "m0d",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=33325",
+   "modarchive_id": 33325,
+   "size": 149368
+  },
+  {
+   "file": "a_winter_kiss.xm",
+   "title": "A Winter Kiss",
+   "artist": "Drozerix",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=174546",
+   "modarchive_id": 174546,
+   "size": 145430
+  },
+  {
+   "file": "aeolus.xm",
+   "title": "AEOLUS",
+   "artist": "JAM",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=177398",
+   "modarchive_id": 177398,
+   "size": 249707
+  },
+  {
+   "file": "4_rndd!.xm",
+   "title": "4_RNDD!",
+   "artist": "Drozerix",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=172898",
+   "modarchive_id": 172898,
+   "size": 40062
+  },
+  {
+   "file": "beyond_-_applefeelings.s3m",
+   "title": "Apple feelings",
+   "artist": "Beyond",
+   "format": "s3m",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=181303",
+   "modarchive_id": 181303,
+   "size": 970560
+  },
+  {
+   "file": "tr-simpsons.s3m",
+   "title": "The Simpsons theme",
+   "artist": "SoDa7",
+   "format": "s3m",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=63962",
+   "modarchive_id": 63962,
+   "size": 355088
+  },
+  {
+   "file": "tr-solarwar.s3m",
+   "title": "SolarWars - IntroTune",
+   "artist": "SoDa7",
+   "format": "s3m",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=63964",
+   "modarchive_id": 63964,
+   "size": 61360
+  },
+  {
+   "file": "2100_a_tale.it",
+   "title": "2100: A tale",
+   "artist": "Beyond",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=171974",
+   "modarchive_id": 171974,
+   "size": 5903437
+  },
+  {
+   "file": "atari_echo.it",
+   "title": "atari_echo",
+   "artist": "NEPTUNIUM237",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=209233",
+   "modarchive_id": 209233,
+   "size": 637237
+  },
+  {
+   "file": "82730-dawn.it",
+   "title": "Dawn",
+   "artist": "Beyond",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=167795",
+   "modarchive_id": 167795,
+   "size": 720081
+  }
+ ]
+}
