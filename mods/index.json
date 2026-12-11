@@ -1,6 +1,6 @@
 {
  "library": "FIN-DSP MOD Radio starter set",
- "license_note": "All tracks Public Domain per their Mod Archive pages; composers credited.",
+ "license_note": "All tracks Public Domain or CC-BY/CC-BY-SA/CC0 per their Mod Archive pages; composers credited.",
  "updated": "2026-12-11",
  "tracks": [
   {
@@ -2062,6 +2062,1206 @@
    "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190600",
    "modarchive_id": 190600,
    "size": 21718
+  },
+  {
+   "file": "Andreas Viklund/av_1200.xm",
+   "title": "Theme of Njals saga",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=34312",
+   "modarchive_id": 34312,
+   "size": 671803
+  },
+  {
+   "file": "Andreas Viklund/av_303.xm",
+   "title": "*** Gate 303 ***",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=34313",
+   "modarchive_id": 34313,
+   "size": 528864
+  },
+  {
+   "file": "Andreas Viklund/av_adr.xm",
+   "title": "A.D.R (Lagoona rmx)",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=34314",
+   "modarchive_id": 34314,
+   "size": 700000
+  },
+  {
+   "file": "Andreas Viklund/av_ajv.xm",
+   "title": "** Allt jag vill **",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=34315",
+   "modarchive_id": 34315,
+   "size": 1319442
+  },
+  {
+   "file": "Andreas Viklund/av_exqui.xm",
+   "title": "Exquisite [TSEC]",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=34316",
+   "modarchive_id": 34316,
+   "size": 805326
+  },
+  {
+   "file": "Andreas Viklund/av_fable.xm",
+   "title": "*** Fable ***",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=34317",
+   "modarchive_id": 34317,
+   "size": 432396
+  },
+  {
+   "file": "Andreas Viklund/av_invis.xm",
+   "title": "Invisible [TSEC]",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=34319",
+   "modarchive_id": 34319,
+   "size": 1485247
+  },
+  {
+   "file": "Andreas Viklund/av_ktb.xm",
+   "title": "Kick the beat [TSEC]",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=34320",
+   "modarchive_id": 34320,
+   "size": 2353743
+  },
+  {
+   "file": "Andreas Viklund/av_letme.xm",
+   "title": "*** Let me in ***",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=34322",
+   "modarchive_id": 34322,
+   "size": 966648
+  },
+  {
+   "file": "Andreas Viklund/av_life.xm",
+   "title": "*** Living ***",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=34323",
+   "modarchive_id": 34323,
+   "size": 2117115
+  },
+  {
+   "file": "Andreas Viklund/av_momnt.xm",
+   "title": "A moment of love...",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=34324",
+   "modarchive_id": 34324,
+   "size": 107986
+  },
+  {
+   "file": "Andreas Viklund/av_out.xm",
+   "title": "Outbreak! [TSEC]",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=34325",
+   "modarchive_id": 34325,
+   "size": 4577794
+  },
+  {
+   "file": "Andreas Viklund/av_solar.xm",
+   "title": "Solar wind [TSEC]",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=34326",
+   "modarchive_id": 34326,
+   "size": 919256
+  },
+  {
+   "file": "Andreas Viklund/av_top.xm",
+   "title": "At the top [TSEC]",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=34328",
+   "modarchive_id": 34328,
+   "size": 1232532
+  },
+  {
+   "file": "Andreas Viklund/av_trxah.xm",
+   "title": "Traxah symphonee",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=34329",
+   "modarchive_id": 34329,
+   "size": 1886775
+  },
+  {
+   "file": "fisk0/chiphop.xm",
+   "title": "chiphop/arp. abuse",
+   "artist": "fisk0",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=36772",
+   "modarchive_id": 36772,
+   "size": 126169
+  },
+  {
+   "file": "Zilly Mike/blade_of_fire.xm",
+   "title": "Blade of fire",
+   "artist": "Zilly Mike",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=37197",
+   "modarchive_id": 37197,
+   "size": 1143817
+  },
+  {
+   "file": "Zilly Mike/complex_thoughts.xm",
+   "title": "Complex Thoughts",
+   "artist": "Zilly Mike",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=38451",
+   "modarchive_id": 38451,
+   "size": 443167
+  },
+  {
+   "file": "TDK/11thhour.mod",
+   "title": "11th-hour",
+   "artist": "TDK",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=67104",
+   "modarchive_id": 67104,
+   "size": 32228
+  },
+  {
+   "file": "Andreas Viklund/alw.xm",
+   "title": "PerZZ/Viklund: A.L.W",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=134597",
+   "modarchive_id": 134597,
+   "size": 2831487
+  },
+  {
+   "file": "Andreas Viklund/a_different_reality_lagoona_remix.xm",
+   "title": "A.D.R (Lagoona rmx)",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=134786",
+   "modarchive_id": 134786,
+   "size": 700000
+  },
+  {
+   "file": "Andreas Viklund/all_that_matters.xm",
+   "title": "All that matters",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=134799",
+   "modarchive_id": 134799,
+   "size": 1844960
+  },
+  {
+   "file": "Andreas Viklund/allt_jag_vill.xm",
+   "title": "** Allt jag vill **",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=134810",
+   "modarchive_id": 134810,
+   "size": 1319442
+  },
+  {
+   "file": "Andreas Viklund/andreas_v_avalanche.xm",
+   "title": "Andreas V: Avalanche",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=134811",
+   "modarchive_id": 134811,
+   "size": 2345139
+  },
+  {
+   "file": "Andreas Viklund/andreas_theme.xm",
+   "title": "Andreas&#039; theme",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=134819",
+   "modarchive_id": 134819,
+   "size": 157348
+  },
+  {
+   "file": "Andreas Viklund/core_meltdown.xm",
+   "title": "-= Core meltdown =-",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=134831",
+   "modarchive_id": 134831,
+   "size": 1293736
+  },
+  {
+   "file": "Andreas Viklund/daydreamer.xm",
+   "title": "Daydreamer",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=134843",
+   "modarchive_id": 134843,
+   "size": 1115342
+  },
+  {
+   "file": "Andreas Viklund/do_you_want_me_remix.xm",
+   "title": "Do you want me [rmx]",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=134854",
+   "modarchive_id": 134854,
+   "size": 4520239
+  },
+  {
+   "file": "Andreas Viklund/dont_stop.xm",
+   "title": "By: Andreas Viklund",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=134855",
+   "modarchive_id": 134855,
+   "size": 255555
+  },
+  {
+   "file": "Andreas Viklund/dance_nation_remix.xm",
+   "title": "dAnCe  nAtioN -remix",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=135090",
+   "modarchive_id": 135090,
+   "size": 1313149
+  },
+  {
+   "file": "Andreas Viklund/andreas_viklund_-_contact.xm",
+   "title": "By: Andreas Viklund",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=157241",
+   "modarchive_id": 157241,
+   "size": 230305
+  },
+  {
+   "file": "Andreas Viklund/andreas_viklund_-_future.xm",
+   "title": "By: Andreas Viklund",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=157245",
+   "modarchive_id": 157245,
+   "size": 394634
+  },
+  {
+   "file": "Andreas Viklund/andreas_viklund_-_dreamland.xm",
+   "title": "By: Andreas Viklund",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=157255",
+   "modarchive_id": 157255,
+   "size": 445773
+  },
+  {
+   "file": "Andreas Viklund/andreas_viklund_-_harmony.xm",
+   "title": "By: Andreas Viklund",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=157256",
+   "modarchive_id": 157256,
+   "size": 402497
+  },
+  {
+   "file": "null1024/bluredinsanity.xm",
+   "title": "Blured Insanity",
+   "artist": "null1024",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=158764",
+   "modarchive_id": 158764,
+   "size": 212846
+  },
+  {
+   "file": "null1024/doomedtechnicmecha.xm",
+   "title": "Doomed.Technic.Mecha",
+   "artist": "null1024",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=160123",
+   "modarchive_id": 160123,
+   "size": 140744
+  },
+  {
+   "file": "Sample Damage/couch_do.xm",
+   "title": "Couch Doctor",
+   "artist": "Sample Damage",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=163066",
+   "modarchive_id": 163066,
+   "size": 1377860
+  },
+  {
+   "file": "Noiz Genesis/ctf.it",
+   "title": "CTF",
+   "artist": "Noiz Genesis",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=168867",
+   "modarchive_id": 168867,
+   "size": 505792
+  },
+  {
+   "file": "null1024/advanced_impulse_system.xm",
+   "title": "advanced_impulse_system.xm",
+   "artist": "null1024",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=169400",
+   "modarchive_id": 169400,
+   "size": 117472
+  },
+  {
+   "file": "Zilly Mike/69027-at_the_top.mod",
+   "title": "at the top",
+   "artist": "Zilly Mike",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=169999",
+   "modarchive_id": 169999,
+   "size": 95130
+  },
+  {
+   "file": "Zilly Mike/beefeater.mod",
+   "title": "beefeater",
+   "artist": "Zilly Mike",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=170004",
+   "modarchive_id": 170004,
+   "size": 127162
+  },
+  {
+   "file": "null1024/double-width-grin.xm",
+   "title": "double width grin",
+   "artist": "null1024",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=170813",
+   "modarchive_id": 170813,
+   "size": 161206
+  },
+  {
+   "file": "LoneStarX/brokenequipment.xm",
+   "title": "brokenequipment.xm",
+   "artist": "LoneStarX",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=171607",
+   "modarchive_id": 171607,
+   "size": 335080
+  },
+  {
+   "file": "elPatrixF/algoestacambiando8bit.it",
+   "title": "aLGO ESTA CAMBIANDo",
+   "artist": "elPatrixF",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=172612",
+   "modarchive_id": 172612,
+   "size": 175607
+  },
+  {
+   "file": "Thedinosaur/dans_le_ciel.it",
+   "title": "untitled",
+   "artist": "Thedinosaur",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=172712",
+   "modarchive_id": 172712,
+   "size": 27822
+  },
+  {
+   "file": "Thedinosaur/burningskies.it",
+   "title": "Burning Skies",
+   "artist": "Thedinosaur",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=173015",
+   "modarchive_id": 173015,
+   "size": 15698
+  },
+  {
+   "file": "Thedinosaur/84899-amber.it",
+   "title": "Amber",
+   "artist": "Thedinosaur",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=173061",
+   "modarchive_id": 173061,
+   "size": 5374635
+  },
+  {
+   "file": "elPatrixF/bookmarks_chiptune_version.it",
+   "title": "Bookmarks",
+   "artist": "elPatrixF",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=174851",
+   "modarchive_id": 174851,
+   "size": 94706
+  },
+  {
+   "file": "meh/chipthing.xm",
+   "title": "chipthing.xm",
+   "artist": "meh",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=178753",
+   "modarchive_id": 178753,
+   "size": 47144
+  },
+  {
+   "file": "Anna-Mae/anna-mae_-_darkness.xm",
+   "title": "anna-mae_-_darkness.xm",
+   "artist": "Anna-Mae",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=181398",
+   "modarchive_id": 181398,
+   "size": 66631
+  },
+  {
+   "file": "Djego Flochs/djfl_yesterday.mptm",
+   "title": "Yesterday",
+   "artist": "Djego Flochs",
+   "format": "mptm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=186056",
+   "modarchive_id": 186056,
+   "size": 127288
+  },
+  {
+   "file": "Djego Flochs/djfl_-_journey.xm",
+   "title": "Journey",
+   "artist": "Djego Flochs",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=186523",
+   "modarchive_id": 186523,
+   "size": 1647896
+  },
+  {
+   "file": "Djego Flochs/djfl_-_humanos.xm",
+   "title": "HumanOS",
+   "artist": "Djego Flochs",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=186647",
+   "modarchive_id": 186647,
+   "size": 806981
+  },
+  {
+   "file": "ant512/ant512-oh_well.xm",
+   "title": "ant512-oh_well.xm",
+   "artist": "ant512",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=186662",
+   "modarchive_id": 186662,
+   "size": 10040
+  },
+  {
+   "file": "ant512/ant512-climb_time.xm",
+   "title": "ant512-climb_time.xm",
+   "artist": "ant512",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=186663",
+   "modarchive_id": 186663,
+   "size": 13355
+  },
+  {
+   "file": "ant512/ant512-bounce.xm",
+   "title": "ant512-bounce.xm",
+   "artist": "ant512",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=186776",
+   "modarchive_id": 186776,
+   "size": 16240
+  },
+  {
+   "file": "ant512/ant512_-_something_sinister.xm",
+   "title": "ant512_-_something_sinister.xm",
+   "artist": "ant512",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=186833",
+   "modarchive_id": 186833,
+   "size": 21162
+  },
+  {
+   "file": "ant512/ant512_-_untitled.xm",
+   "title": "ant512_-_untitled.xm",
+   "artist": "ant512",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=187019",
+   "modarchive_id": 187019,
+   "size": 26716
+  },
+  {
+   "file": "ant512/ant512_-_untitled3.xm",
+   "title": "ant512_-_untitled3.xm",
+   "artist": "ant512",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=187020",
+   "modarchive_id": 187020,
+   "size": 16928
+  },
+  {
+   "file": "Metro28/1chh.it",
+   "title": "1 channel hack",
+   "artist": "Metro28",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=192459",
+   "modarchive_id": 192459,
+   "size": 999
+  },
+  {
+   "file": "ant512/ant512_-_untitled3_9.xm",
+   "title": "ant512_-_untitled3_9.xm",
+   "artist": "ant512",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=192901",
+   "modarchive_id": 192901,
+   "size": 28263
+  },
+  {
+   "file": "cs127/cs127_-_1400.it",
+   "title": "1400",
+   "artist": "cs127",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=201790",
+   "modarchive_id": 201790,
+   "size": 3917960
+  },
+  {
+   "file": "cs127/cs127_-_16-bit.it",
+   "title": "16-bit",
+   "artist": "cs127",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=201791",
+   "modarchive_id": 201791,
+   "size": 4851174
+  },
+  {
+   "file": "cs127/cs127_-_tomorrow.it",
+   "title": "Tomorrow",
+   "artist": "cs127",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=201792",
+   "modarchive_id": 201792,
+   "size": 4519827
+  },
+  {
+   "file": "cs127/cs127_-_exosphere.it",
+   "title": "Exosphere",
+   "artist": "cs127",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=201893",
+   "modarchive_id": 201893,
+   "size": 6744705
+  },
+  {
+   "file": "cs127/cs127_-_stars.it",
+   "title": "Stars",
+   "artist": "cs127",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=201894",
+   "modarchive_id": 201894,
+   "size": 4669606
+  },
+  {
+   "file": "cs127/cs127_-_stars_4ch.mod",
+   "title": "Stars (4ch. version)",
+   "artist": "cs127",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=201917",
+   "modarchive_id": 201917,
+   "size": 217774
+  },
+  {
+   "file": "cs127/cs127_-_distance.it",
+   "title": "Distance",
+   "artist": "cs127",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=202143",
+   "modarchive_id": 202143,
+   "size": 6086057
+  },
+  {
+   "file": "congusbongus/congusbongus_-_mammoth.xm",
+   "title": "Mammoth",
+   "artist": "congusbongus",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=205204",
+   "modarchive_id": 205204,
+   "size": 1284811
+  },
+  {
+   "file": "cs127/cs127_-_moving_on.it",
+   "title": "Moving On",
+   "artist": "cs127",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=205769",
+   "modarchive_id": 205769,
+   "size": 6850920
+  },
+  {
+   "file": "cs127/cs127_-_squishy.it",
+   "title": "squishy",
+   "artist": "cs127",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=206413",
+   "modarchive_id": 206413,
+   "size": 51755
+  },
+  {
+   "file": "cs127/cs127_-_the_economy.it",
+   "title": "the economy",
+   "artist": "cs127",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=206610",
+   "modarchive_id": 206610,
+   "size": 31882
+  },
+  {
+   "file": "cs127/cs127_-_long_division.it",
+   "title": "long division",
+   "artist": "cs127",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=206616",
+   "modarchive_id": 206616,
+   "size": 82947
+  },
+  {
+   "file": "cs127/cs127_-_lost_to_time.it",
+   "title": "lost to time",
+   "artist": "cs127",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=206660",
+   "modarchive_id": 206660,
+   "size": 3720476
+  },
+  {
+   "file": "cs127/cs127_-_are_we_there_yet.it",
+   "title": "are we there yet",
+   "artist": "cs127",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=206734",
+   "modarchive_id": 206734,
+   "size": 92162
+  },
+  {
+   "file": "cs127/cs127_-_another_chance.mptm",
+   "title": "another chance",
+   "artist": "cs127",
+   "format": "mptm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=206772",
+   "modarchive_id": 206772,
+   "size": 136166
+  },
+  {
+   "file": "cs127/cs127_-_floating_in_a_dream.it",
+   "title": "floating in a dream",
+   "artist": "cs127",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=206773",
+   "modarchive_id": 206773,
+   "size": 369212
+  },
+  {
+   "file": "cs127/cs127_-_phenyl_group.it",
+   "title": "phenyl group",
+   "artist": "cs127",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=206774",
+   "modarchive_id": 206774,
+   "size": 31552
+  },
+  {
+   "file": "cs127/cs127_-_platinum_void.it",
+   "title": "platinum void",
+   "artist": "cs127",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=206779",
+   "modarchive_id": 206779,
+   "size": 265510
+  },
+  {
+   "file": "cs127/cs127_-_crystal_disks.it",
+   "title": "crystal disks",
+   "artist": "cs127",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=206821",
+   "modarchive_id": 206821,
+   "size": 1321962
+  },
+  {
+   "file": "cs127/cs127_-_the_destination.it",
+   "title": "the destination",
+   "artist": "cs127",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=206822",
+   "modarchive_id": 206822,
+   "size": 230229
+  },
+  {
+   "file": "cs127/cs127_-_never_too_late.it",
+   "title": "Never Too Late",
+   "artist": "cs127",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=206928",
+   "modarchive_id": 206928,
+   "size": 4055842
+  },
+  {
+   "file": "congusbongus/dogs_of_cyberspace.xm",
+   "title": "Dogs of Cyberspace",
+   "artist": "congusbongus",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=207032",
+   "modarchive_id": 207032,
+   "size": 693197
+  },
+  {
+   "file": "Djego Flochs/djfl_-_wandering_mod.it",
+   "title": "Wandering Mod",
+   "artist": "Djego Flochs",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=207528",
+   "modarchive_id": 207528,
+   "size": 84983
+  },
+  {
+   "file": "RayXtray/djvictro_-_kb_g.xm",
+   "title": "djvictro_-_kb_g.xm",
+   "artist": "RayXtray",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=207850",
+   "modarchive_id": 207850,
+   "size": 1226123
+  },
+  {
+   "file": "RayXtray/autvbs.xm",
+   "title": "autvbs.xm",
+   "artist": "RayXtray",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=207851",
+   "modarchive_id": 207851,
+   "size": 2806572
+  },
+  {
+   "file": "Djego Flochs/djfl_-_become_the_constraints.it",
+   "title": "Become the constraints",
+   "artist": "Djego Flochs",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=207980",
+   "modarchive_id": 207980,
+   "size": 470990
+  },
+  {
+   "file": "cs127/cs127_-_endless_facility.it",
+   "title": "Endless Facility",
+   "artist": "cs127",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=208110",
+   "modarchive_id": 208110,
+   "size": 4531637
+  },
+  {
+   "file": "cs127/cs127_-_digital_rectal_exam.mod",
+   "title": "digital rectal exam",
+   "artist": "cs127",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=208161",
+   "modarchive_id": 208161,
+   "size": 86752
+  },
+  {
+   "file": "Djego Flochs/djfl_-_unconscious_tune.xm",
+   "title": "Unconscious tune",
+   "artist": "Djego Flochs",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=208186",
+   "modarchive_id": 208186,
+   "size": 47455
+  },
+  {
+   "file": "Drakonpod/drakonpod-fuzion_mixer_-_the_pathpioneer_lucia.it",
+   "title": "The Pathpioneer Lucia",
+   "artist": "Drakonpod",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=209053",
+   "modarchive_id": 209053,
+   "size": 4904041
+  },
+  {
+   "file": "Djego Flochs/djfl_-_made_for_a_specific_night.it",
+   "title": "Made for a specific night",
+   "artist": "Djego Flochs",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=209124",
+   "modarchive_id": 209124,
+   "size": 591537
+  },
+  {
+   "file": "ant512/ant512_-_untitled10_2.xm",
+   "title": "ant512_-_untitled10_2.xm",
+   "artist": "ant512",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=209370",
+   "modarchive_id": 209370,
+   "size": 17388
+  },
+  {
+   "file": "Djego Flochs/djfl_-_disappointing_events.mptm",
+   "title": "Disappointing events",
+   "artist": "Djego Flochs",
+   "format": "mptm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=209633",
+   "modarchive_id": 209633,
+   "size": 769085
+  },
+  {
+   "file": "Djego Flochs/djfl_-_nueve.it",
+   "title": "NUEVE",
+   "artist": "Djego Flochs",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=210252",
+   "modarchive_id": 210252,
+   "size": 312202
+  },
+  {
+   "file": "Djego Flochs/djfl_-_fake_triplets.xm",
+   "title": "Fake triplets",
+   "artist": "Djego Flochs",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=210277",
+   "modarchive_id": 210277,
+   "size": 10788
+  },
+  {
+   "file": "Djego Flochs/djfl_-_three_kinds.mptm",
+   "title": "Three kinds",
+   "artist": "Djego Flochs",
+   "format": "mptm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=210464",
+   "modarchive_id": 210464,
+   "size": 664251
+  },
+  {
+   "file": "cs127/cs127_-_sunshine.it",
+   "title": "Sunshine",
+   "artist": "cs127",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=210469",
+   "modarchive_id": 210469,
+   "size": 1872259
+  },
+  {
+   "file": "Djego Flochs/djfl_-_unafraid.it",
+   "title": "Unafraid",
+   "artist": "Djego Flochs",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=210671",
+   "modarchive_id": 210671,
+   "size": 267633
+  },
+  {
+   "file": "Djego Flochs/djfl_-_expect_confusion.it",
+   "title": "Expect confusion",
+   "artist": "Djego Flochs",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=210802",
+   "modarchive_id": 210802,
+   "size": 621887
+  },
+  {
+   "file": "Djego Flochs/djfl_-_interioridad.it",
+   "title": "Interioridad",
+   "artist": "Djego Flochs",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=210901",
+   "modarchive_id": 210901,
+   "size": 100963
+  },
+  {
+   "file": "cs127/cs127_-_a_new_page.it",
+   "title": "A New Page",
+   "artist": "cs127",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=210959",
+   "modarchive_id": 210959,
+   "size": 2781971
+  },
+  {
+   "file": "Djego Flochs/djfl_-_what_if_i_took_you.it",
+   "title": "What if I &#039;took&#039; you?",
+   "artist": "Djego Flochs",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=211109",
+   "modarchive_id": 211109,
+   "size": 216058
+  },
+  {
+   "file": "Djego Flochs/djfl_-_almonds.it",
+   "title": "Almonds",
+   "artist": "Djego Flochs",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=211187",
+   "modarchive_id": 211187,
+   "size": 457420
+  },
+  {
+   "file": "Djego Flochs/djfl_-_unclear.xm",
+   "title": "Unclear",
+   "artist": "Djego Flochs",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=211232",
+   "modarchive_id": 211232,
+   "size": 337904
+  },
+  {
+   "file": "Djego Flochs/djfl_-_incongruence.xm",
+   "title": "Incongruence",
+   "artist": "Djego Flochs",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=211291",
+   "modarchive_id": 211291,
+   "size": 143354
+  },
+  {
+   "file": "Djego Flochs/djfl_-_tough_week.it",
+   "title": "Tough week",
+   "artist": "Djego Flochs",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=211374",
+   "modarchive_id": 211374,
+   "size": 154815
+  },
+  {
+   "file": "congusbongus/congusbongus_-_shuffle.xm",
+   "title": "Shuffle",
+   "artist": "congusbongus",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=211523",
+   "modarchive_id": 211523,
+   "size": 606904
+  },
+  {
+   "file": "Djego Flochs/djfl_-_last_month.it",
+   "title": "Last month",
+   "artist": "Djego Flochs",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=211823",
+   "modarchive_id": 211823,
+   "size": 93408
+  },
+  {
+   "file": "Djego Flochs/djfl_-_sudden_cold_strikes.it",
+   "title": "Sudden cold strikes!",
+   "artist": "Djego Flochs",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=212148",
+   "modarchive_id": 212148,
+   "size": 211734
+  },
+  {
+   "file": "Djego Flochs/djfl_-_funky_disillusion.mptm",
+   "title": "Funky disillusion",
+   "artist": "Djego Flochs",
+   "format": "mptm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=212179",
+   "modarchive_id": 212179,
+   "size": 655181
+  },
+  {
+   "file": "Djego Flochs/djfl_-_twiddling_fourths.xm",
+   "title": "Twiddling fourths",
+   "artist": "Djego Flochs",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=212795",
+   "modarchive_id": 212795,
+   "size": 35966
+  },
+  {
+   "file": "Djego Flochs/djfl_-_zavarban_voltunk.it",
+   "title": "Zavarban voltunk",
+   "artist": "Djego Flochs",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=213186",
+   "modarchive_id": 213186,
+   "size": 477456
+  },
+  {
+   "file": "Djego Flochs/djfl_-_fore_shadowed.xm",
+   "title": "(Fore)shadowed",
+   "artist": "Djego Flochs",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=213619",
+   "modarchive_id": 213619,
+   "size": 43802
+  },
+  {
+   "file": "Djego Flochs/djfl_-_a_rather_informal_earworm.it",
+   "title": "A rather informal earworm",
+   "artist": "Djego Flochs",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=213904",
+   "modarchive_id": 213904,
+   "size": 387367
+  },
+  {
+   "file": "Djego Flochs/djfl_-_i_forgot_how_to_chip.xm",
+   "title": "I forgot how to chip",
+   "artist": "Djego Flochs",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=214220",
+   "modarchive_id": 214220,
+   "size": 75692
+  },
+  {
+   "file": "Djego Flochs/djfl_-_no_space_to_breathe.it",
+   "title": "No space to breathe",
+   "artist": "Djego Flochs",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=214749",
+   "modarchive_id": 214749,
+   "size": 195824
+  },
+  {
+   "file": "iMakeMusic/destiny.mptm",
+   "title": "Destiny",
+   "artist": "iMakeMusic",
+   "format": "mptm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=215135",
+   "modarchive_id": 215135,
+   "size": 138385
+  },
+  {
+   "file": "Djego Flochs/djfl_-_i_swear_i_can_see_you_everywhere.it",
+   "title": "I. S. I. C. S. Y. E.",
+   "artist": "Djego Flochs",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=215376",
+   "modarchive_id": 215376,
+   "size": 545580
+  },
+  {
+   "file": "Djego Flochs/djfl_-_once_sided_with_machines.it",
+   "title": "Once sided with machines",
+   "artist": "Djego Flochs",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=215826",
+   "modarchive_id": 215826,
+   "size": 696214
   }
  ]
 }
