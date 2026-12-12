@@ -10412,6 +10412,246 @@
    "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=215969",
    "modarchive_id": 215969,
    "size": 67012
+  },
+  {
+   "file": "MiaFan2010/katiecadet-chipdisco.it",
+   "title": "ChipDisco",
+   "artist": "MiaFan2010",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://archive.org/details/MiaFan2010TrackerMusicArchive",
+   "modarchive_id": null,
+   "size": 13443
+  },
+  {
+   "file": "MiaFan2010/katiecadet-coolchiptune.it",
+   "title": "Chiptune #1",
+   "artist": "MiaFan2010",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://archive.org/details/MiaFan2010TrackerMusicArchive",
+   "modarchive_id": null,
+   "size": 3054
+  },
+  {
+   "file": "MiaFan2010/katiecadet-deepwaves.xm",
+   "title": "Deep Waves",
+   "artist": "MiaFan2010",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://archive.org/details/MiaFan2010TrackerMusicArchive",
+   "modarchive_id": null,
+   "size": 289213
+  },
+  {
+   "file": "MiaFan2010/katiecadet-filterness.it",
+   "title": "Filterness",
+   "artist": "MiaFan2010",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://archive.org/details/MiaFan2010TrackerMusicArchive",
+   "modarchive_id": null,
+   "size": 32124
+  },
+  {
+   "file": "MiaFan2010/katiecadet-simplechords.it",
+   "title": "Simple Chords",
+   "artist": "MiaFan2010",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://archive.org/details/MiaFan2010TrackerMusicArchive",
+   "modarchive_id": null,
+   "size": 3053
+  },
+  {
+   "file": "MiaFan2010/katiecadet-superdance.it",
+   "title": "Super Dance",
+   "artist": "MiaFan2010",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://archive.org/details/MiaFan2010TrackerMusicArchive",
+   "modarchive_id": null,
+   "size": 95338
+  },
+  {
+   "file": "MiaFan2010/kc-basslinetech.xm",
+   "title": "Bassline Techno",
+   "artist": "MiaFan2010",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://archive.org/details/MiaFan2010TrackerMusicArchive",
+   "modarchive_id": null,
+   "size": 31620
+  },
+  {
+   "file": "MiaFan2010/kc-basslinetechhqedit.xm",
+   "title": "BasslineTechno(HQ)",
+   "artist": "MiaFan2010",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://archive.org/details/MiaFan2010TrackerMusicArchive",
+   "modarchive_id": null,
+   "size": 180379
+  },
+  {
+   "file": "MiaFan2010/kc-bunnyonloose.xm",
+   "title": "Bunny On The Loose",
+   "artist": "MiaFan2010",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://archive.org/details/MiaFan2010TrackerMusicArchive",
+   "modarchive_id": null,
+   "size": 44865
+  },
+  {
+   "file": "MiaFan2010/kc-cfun.it",
+   "title": "Chiptune Fun!",
+   "artist": "MiaFan2010",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://archive.org/details/MiaFan2010TrackerMusicArchive",
+   "modarchive_id": null,
+   "size": 3296
+  },
+  {
+   "file": "MiaFan2010/kc-chiptunefunv2.it",
+   "title": "ChiptuneFun!V2",
+   "artist": "MiaFan2010",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://archive.org/details/MiaFan2010TrackerMusicArchive",
+   "modarchive_id": null,
+   "size": 4366
+  },
+  {
+   "file": "MiaFan2010/kc-dancinonamiga.mod",
+   "title": "DancinOnAmiga-KC-",
+   "artist": "MiaFan2010",
+   "format": "mod",
+   "license": "Public Domain",
+   "modarchive_url": "https://archive.org/details/MiaFan2010TrackerMusicArchive",
+   "modarchive_id": null,
+   "size": 43888
+  },
+  {
+   "file": "MiaFan2010/kc-filternessextended.it",
+   "title": "Filterness(Extended)",
+   "artist": "MiaFan2010",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://archive.org/details/MiaFan2010TrackerMusicArchive",
+   "modarchive_id": null,
+   "size": 32994
+  },
+  {
+   "file": "MiaFan2010/kc-loopedchiptune.it",
+   "title": "Chiptune #2",
+   "artist": "MiaFan2010",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://archive.org/details/MiaFan2010TrackerMusicArchive",
+   "modarchive_id": null,
+   "size": 5285
+  },
+  {
+   "file": "MiaFan2010/kc-olddancething.xm",
+   "title": "Old Dance Thing",
+   "artist": "MiaFan2010",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://archive.org/details/MiaFan2010TrackerMusicArchive",
+   "modarchive_id": null,
+   "size": 104150
+  },
+  {
+   "file": "MiaFan2010/kc-synthless2014edit.it",
+   "title": "Synthless(2014Edit)",
+   "artist": "MiaFan2010",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://archive.org/details/MiaFan2010TrackerMusicArchive",
+   "modarchive_id": null,
+   "size": 3477091
+  },
+  {
+   "file": "MiaFan2010/kc-techrockloop.s3m",
+   "title": "kc-techrockloop",
+   "artist": "MiaFan2010",
+   "format": "s3m",
+   "license": "Public Domain",
+   "modarchive_url": "https://archive.org/details/MiaFan2010TrackerMusicArchive",
+   "modarchive_id": null,
+   "size": 69648
+  },
+  {
+   "file": "MiaFan2010/miafan2010_-_aryx_remix_2012.it",
+   "title": "Aryx Remix 2012",
+   "artist": "MiaFan2010",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://archive.org/details/MiaFan2010TrackerMusicArchive",
+   "modarchive_id": null,
+   "size": 1282354
+  },
+  {
+   "file": "MiaFan2010/miafan2010_-_aryx_trance_mix.it",
+   "title": "Aryx Trance Mix",
+   "artist": "MiaFan2010",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://archive.org/details/MiaFan2010TrackerMusicArchive",
+   "modarchive_id": null,
+   "size": 607662
+  },
+  {
+   "file": "MiaFan2010/miafan2010_-_civilize.it",
+   "title": "Civilize",
+   "artist": "MiaFan2010",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://archive.org/details/MiaFan2010TrackerMusicArchive",
+   "modarchive_id": null,
+   "size": 807322
+  },
+  {
+   "file": "MiaFan2010/miafan2010_-_dreamline.it",
+   "title": "Dreamline",
+   "artist": "MiaFan2010",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://archive.org/details/MiaFan2010TrackerMusicArchive",
+   "modarchive_id": null,
+   "size": 553080
+  },
+  {
+   "file": "MiaFan2010/miafan2010_-_speed_chip.s3m",
+   "title": "SpeedChip",
+   "artist": "MiaFan2010",
+   "format": "s3m",
+   "license": "Public Domain",
+   "modarchive_url": "https://archive.org/details/MiaFan2010TrackerMusicArchive",
+   "modarchive_id": null,
+   "size": 7952
+  },
+  {
+   "file": "MiaFan2010/miafan2010_-_synthless.it",
+   "title": "Synthless (Looped)",
+   "artist": "MiaFan2010",
+   "format": "it",
+   "license": "Public Domain",
+   "modarchive_url": "https://archive.org/details/MiaFan2010TrackerMusicArchive",
+   "modarchive_id": null,
+   "size": 3473931
+  },
+  {
+   "file": "MiaFan2010/miafan2010_-_you_would_be_here.xm",
+   "title": "You Would Be Here",
+   "artist": "MiaFan2010",
+   "format": "xm",
+   "license": "Public Domain",
+   "modarchive_url": "https://archive.org/details/MiaFan2010TrackerMusicArchive",
+   "modarchive_id": null,
+   "size": 27529
   }
  ]
 }
