@@ -1,7 +1,7 @@
 {
  "library": "FIN-DSP MOD Radio starter set",
  "license_note": "All tracks Public Domain or CC-BY/CC-BY-SA/CC0 per their Mod Archive pages, plus the DJ Nick collection (via Resofactor); composers credited, plus the Neuro Dancer collection (via Resofactor, Aminet free distribution).",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "tracks": [
   {
    "file": "8bit_castle.mod",
@@ -5352,6 +5352,5066 @@
    "modarchive_url": null,
    "modarchive_id": null,
    "size": 323066
+  },
+  {
+   "file": "Andreas Viklund/dreams.xm",
+   "title": "*** Dreams ***",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=40503",
+   "modarchive_id": 40503,
+   "size": 524149
+  },
+  {
+   "file": "Andreas Viklund/dreams2.xm",
+   "title": "*** Dreams 2 ***",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=40515",
+   "modarchive_id": 40515,
+   "size": 965904
+  },
+  {
+   "file": "Andreas Viklund/dreams3.xm",
+   "title": "*** Dreams 3 ***",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=40518",
+   "modarchive_id": 40518,
+   "size": 707820
+  },
+  {
+   "file": "Andreas Viklund/e_dreams.xm",
+   "title": "By: Andreas Viklund",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=40646",
+   "modarchive_id": 40646,
+   "size": 313100
+  },
+  {
+   "file": "Andreas Viklund/faraway.xm",
+   "title": "By: Andreas Viklund",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=41378",
+   "modarchive_id": 41378,
+   "size": 395925
+  },
+  {
+   "file": "TSEC/feelings.xm",
+   "title": "*** Feelings ***",
+   "artist": "TSEC",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=41763",
+   "modarchive_id": 41763,
+   "size": 795515
+  },
+  {
+   "file": "Zilly Mike/endless_river.mod",
+   "title": "endless river",
+   "artist": "Zilly Mike",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=42034",
+   "modarchive_id": 42034,
+   "size": 131896
+  },
+  {
+   "file": "Zilly Mike/forestofcalm.xm",
+   "title": "forest of calmness",
+   "artist": "Zilly Mike",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=43176",
+   "modarchive_id": 43176,
+   "size": 365477
+  },
+  {
+   "file": "Zilly Mike/forgottenone.xm",
+   "title": "The forgotten one",
+   "artist": "Zilly Mike",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=43235",
+   "modarchive_id": 43235,
+   "size": 416926
+  },
+  {
+   "file": "Zilly Mike/gone_forever.mod",
+   "title": "gone forever",
+   "artist": "Zilly Mike",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=44003",
+   "modarchive_id": 44003,
+   "size": 250226
+  },
+  {
+   "file": "Andreas Viklund/imagine.xm",
+   "title": "Imagine [TSEC ]",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=45223",
+   "modarchive_id": 45223,
+   "size": 933005
+  },
+  {
+   "file": "Zilly Mike/mind_traveller.xm",
+   "title": "Mind Traveller",
+   "artist": "Zilly Mike",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=51825",
+   "modarchive_id": 51825,
+   "size": 300149
+  },
+  {
+   "file": "Zilly Mike/money.xm",
+   "title": "money - remix &#039;99",
+   "artist": "Zilly Mike",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=52358",
+   "modarchive_id": 52358,
+   "size": 493352
+  },
+  {
+   "file": "Zilly Mike/positive_energy.xm",
+   "title": "Positive Energy",
+   "artist": "Zilly Mike",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=56082",
+   "modarchive_id": 56082,
+   "size": 596084
+  },
+  {
+   "file": "Zilly Mike/smoothsea.xm",
+   "title": "The smooth sea",
+   "artist": "Zilly Mike",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=57564",
+   "modarchive_id": 57564,
+   "size": 259237
+  },
+  {
+   "file": "Andreas Viklund/unlisted.xm",
+   "title": "Unlisted",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=59004",
+   "modarchive_id": 59004,
+   "size": 571434
+  },
+  {
+   "file": "Zilly Mike/vintersaga.xm",
+   "title": "Vintersaga remix",
+   "artist": "Zilly Mike",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=60154",
+   "modarchive_id": 60154,
+   "size": 366882
+  },
+  {
+   "file": "Zilly Mike/the_softliner.mod",
+   "title": "the soft-liner",
+   "artist": "Zilly Mike",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=61156",
+   "modarchive_id": 61156,
+   "size": 116970
+  },
+  {
+   "file": "Zilly Mike/summersnear.xm",
+   "title": "Summer&#039;s near",
+   "artist": "Zilly Mike",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=61164",
+   "modarchive_id": 61164,
+   "size": 526632
+  },
+  {
+   "file": "TSEC/tsec-hot.xm",
+   "title": "History of time.....",
+   "artist": "TSEC",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=64378",
+   "modarchive_id": 64378,
+   "size": 492083
+  },
+  {
+   "file": "TSEC/tsec-id8.xm",
+   "title": "*** Independence ***",
+   "artist": "TSEC",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=64379",
+   "modarchive_id": 64379,
+   "size": 1131030
+  },
+  {
+   "file": "Andreas Viklund/the_nada_one.mod",
+   "title": "&quot;the nada one&quot;",
+   "artist": "Andreas Viklund",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=79216",
+   "modarchive_id": 79216,
+   "size": 197704
+  },
+  {
+   "file": "Andreas Viklund/everlasting_smile.xm",
+   "title": "Everlasting smile",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=134883",
+   "modarchive_id": 134883,
+   "size": 1805087
+  },
+  {
+   "file": "Andreas Viklund/faraway_love_-_chip.xm",
+   "title": "Faraway love - Chip!",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=134905",
+   "modarchive_id": 134905,
+   "size": 39534
+  },
+  {
+   "file": "Andreas Viklund/gate_303_-_demomix.xm",
+   "title": "*** Gate 303 ***",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=134917",
+   "modarchive_id": 134917,
+   "size": 846389
+  },
+  {
+   "file": "Andreas Viklund/harmony-partyedit.xm",
+   "title": "*Harmony-PartyEdit*",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=134930",
+   "modarchive_id": 134930,
+   "size": 507263
+  },
+  {
+   "file": "Andreas Viklund/harmony-sadlove.xm",
+   "title": "* Harmony-SadLove *",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=134944",
+   "modarchive_id": 134944,
+   "size": 583625
+  },
+  {
+   "file": "Andreas Viklund/im_sorry_remix.xm",
+   "title": "I&#039;m sorry [remix]",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=134957",
+   "modarchive_id": 134957,
+   "size": 3259703
+  },
+  {
+   "file": "Andreas Viklund/just_too_bad.xm",
+   "title": "Just too bad...",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=134965",
+   "modarchive_id": 134965,
+   "size": 193099
+  },
+  {
+   "file": "Andreas Viklund/la_danco_de_la_vento.xm",
+   "title": "La danco de la vento",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=134989",
+   "modarchive_id": 134989,
+   "size": 710501
+  },
+  {
+   "file": "Andreas Viklund/land_of_imagination.xm",
+   "title": "Land of imagination",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=134990",
+   "modarchive_id": 134990,
+   "size": 2290138
+  },
+  {
+   "file": "Andreas Viklund/let_me_in.xm",
+   "title": "*** Let me in ***",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=135001",
+   "modarchive_id": 135001,
+   "size": 966648
+  },
+  {
+   "file": "Andreas Viklund/lonely_heart.xm",
+   "title": "*** Lonely heart ***",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=135010",
+   "modarchive_id": 135010,
+   "size": 413725
+  },
+  {
+   "file": "Andreas Viklund/mr_doubt.xm",
+   "title": "*** Mr. Doubt ***",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=135011",
+   "modarchive_id": 135011,
+   "size": 283074
+  },
+  {
+   "file": "Andreas Viklund/relaxing.xm",
+   "title": "*** Relaxing ***",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=135025",
+   "modarchive_id": 135025,
+   "size": 384988
+  },
+  {
+   "file": "Andreas Viklund/studio_54_intro.xm",
+   "title": "Studio 54 intro",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=135036",
+   "modarchive_id": 135036,
+   "size": 613089
+  },
+  {
+   "file": "Andreas Viklund/sweet_things.xm",
+   "title": "[Sweet things]",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=135051",
+   "modarchive_id": 135051,
+   "size": 646996
+  },
+  {
+   "file": "Andreas Viklund/the_beat.xm",
+   "title": "By: Andreas Viklund",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=135052",
+   "modarchive_id": 135052,
+   "size": 392970
+  },
+  {
+   "file": "Andreas Viklund/traxah_symphonee.xm",
+   "title": "Traxah symphonee",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=135071",
+   "modarchive_id": 135071,
+   "size": 1886519
+  },
+  {
+   "file": "Andreas Viklund/walking_in_memphis.xm",
+   "title": "*Walking in Memphis*",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=135076",
+   "modarchive_id": 135076,
+   "size": 335656
+  },
+  {
+   "file": "Andreas Viklund/when_i_saw_you.xm",
+   "title": "By: Andreas Viklund",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=135077",
+   "modarchive_id": 135077,
+   "size": 168411
+  },
+  {
+   "file": "Andreas Viklund/dreams_98_remix.xm",
+   "title": "TSEC: Dreams (98rmx)",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=135101",
+   "modarchive_id": 135101,
+   "size": 596995
+  },
+  {
+   "file": "Andreas Viklund/open_your_mind.xm",
+   "title": "** Open your mind **",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=135125",
+   "modarchive_id": 135125,
+   "size": 1194377
+  },
+  {
+   "file": "Andreas Viklund/visions_of_hope.xm",
+   "title": "= Visions of hope =",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=135136",
+   "modarchive_id": 135136,
+   "size": 387212
+  },
+  {
+   "file": "Andreas Viklund/united_worlds.xm",
+   "title": "- United worlds -",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=135150",
+   "modarchive_id": 135150,
+   "size": 1056542
+  },
+  {
+   "file": "Andreas Viklund/stay-1.xm",
+   "title": "Sash! - Stay [TSEC]",
+   "artist": "Andreas Viklund",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=155143",
+   "modarchive_id": 155143,
+   "size": 693634
+  },
+  {
+   "file": "null1024/liquidbrainsystems.xm",
+   "title": "Liquid Brain Systems",
+   "artist": "null1024",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=158777",
+   "modarchive_id": 158777,
+   "size": 249398
+  },
+  {
+   "file": "Pip Malt/pip-fjords.it",
+   "title": "Fjords",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=162633",
+   "modarchive_id": 162633,
+   "size": 476285
+  },
+  {
+   "file": "Pip Malt/pip-uraniumtolead.it",
+   "title": "Uranium to Lead",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=162688",
+   "modarchive_id": 162688,
+   "size": 1456426
+  },
+  {
+   "file": "Pip Malt/pip-heavypvc.it",
+   "title": "Heavy PVC",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=162917",
+   "modarchive_id": 162917,
+   "size": 504474
+  },
+  {
+   "file": "Pip Malt/pip-amazontrek.it",
+   "title": "Amazon Trek",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=162918",
+   "modarchive_id": 162918,
+   "size": 1228564
+  },
+  {
+   "file": "Pip Malt/pip-theserpentswings.it",
+   "title": "The Serpent&#039;s Wings",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=162963",
+   "modarchive_id": 162963,
+   "size": 1348856
+  },
+  {
+   "file": "Pip Malt/pip-frostbiter.it",
+   "title": "Frostbiter",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=162983",
+   "modarchive_id": 162983,
+   "size": 2524296
+  },
+  {
+   "file": "Pip Malt/pip-freezedried.it",
+   "title": "Freeze-Dried",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=162984",
+   "modarchive_id": 162984,
+   "size": 1673119
+  },
+  {
+   "file": "Pip Malt/pip-morsels.it",
+   "title": "Morsels",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=162985",
+   "modarchive_id": 162985,
+   "size": 834318
+  },
+  {
+   "file": "Pip Malt/pip-thedampforestsofpipia.it",
+   "title": "The Damp Forests of Pipia",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=163020",
+   "modarchive_id": 163020,
+   "size": 2808619
+  },
+  {
+   "file": "Pip Malt/pip-raindrops.it",
+   "title": "Raindrops",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=163068",
+   "modarchive_id": 163068,
+   "size": 955407
+  },
+  {
+   "file": "Pip Malt/pip-dunes.it",
+   "title": "Dunes",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=163069",
+   "modarchive_id": 163069,
+   "size": 614456
+  },
+  {
+   "file": "Pip Malt/pip-monk.it",
+   "title": "Monk",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=163070",
+   "modarchive_id": 163070,
+   "size": 1809727
+  },
+  {
+   "file": "Pip Malt/pip-johnsstache2.it",
+   "title": "John&#039;s &#039;Stache II",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=163071",
+   "modarchive_id": 163071,
+   "size": 257194
+  },
+  {
+   "file": "Pip Malt/pip-wecampinvalleys.it",
+   "title": "We Camp In Valleys",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=163072",
+   "modarchive_id": 163072,
+   "size": 2094250
+  },
+  {
+   "file": "Pip Malt/pip-sundae.it",
+   "title": "Sundae",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=163209",
+   "modarchive_id": 163209,
+   "size": 24250
+  },
+  {
+   "file": "Pip Malt/pip-downtheelevatorshaft.it",
+   "title": "Down the Elevator Shaft",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=163230",
+   "modarchive_id": 163230,
+   "size": 539797
+  },
+  {
+   "file": "Pip Malt/pip-chipotle.it",
+   "title": "Chipotle",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=163359",
+   "modarchive_id": 163359,
+   "size": 39622
+  },
+  {
+   "file": "Pip Malt/pip-brouhaha.it",
+   "title": "Brouhaha",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=163453",
+   "modarchive_id": 163453,
+   "size": 25966
+  },
+  {
+   "file": "Pip Malt/pip-bardsbeardsboats.it",
+   "title": "Bards, Beards, and Boats",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=164501",
+   "modarchive_id": 164501,
+   "size": 2416749
+  },
+  {
+   "file": "Pip Malt/pip-castleoftime.it",
+   "title": "Castle of Time",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=164916",
+   "modarchive_id": 164916,
+   "size": 2548442
+  },
+  {
+   "file": "Pip Malt/pip-decaf.it",
+   "title": "Decaf",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=164930",
+   "modarchive_id": 164930,
+   "size": 440720
+  },
+  {
+   "file": "Pip Malt/pip-thehippospotamus.it",
+   "title": "The Hippo&#039;s Potamus",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=165053",
+   "modarchive_id": 165053,
+   "size": 406495
+  },
+  {
+   "file": "Pip Malt/pip-zirconium.it",
+   "title": "Zirconium",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=165054",
+   "modarchive_id": 165054,
+   "size": 943162
+  },
+  {
+   "file": "Pip Malt/pip-pientznquartz.it",
+   "title": "Pientz n&#039; Quartz",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=165178",
+   "modarchive_id": 165178,
+   "size": 370067
+  },
+  {
+   "file": "Pip Malt/pip-tantrumsgalore.it",
+   "title": "Tantrums Galore",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=165239",
+   "modarchive_id": 165239,
+   "size": 2246004
+  },
+  {
+   "file": "Pip Malt/pip-orquesta.it",
+   "title": "Orquesta",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=165251",
+   "modarchive_id": 165251,
+   "size": 867715
+  },
+  {
+   "file": "Pip Malt/pip-spindlydeals.it",
+   "title": "Spindly Deals",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=165325",
+   "modarchive_id": 165325,
+   "size": 1710107
+  },
+  {
+   "file": "Pip Malt/pip-megalithsintrouble.it",
+   "title": "Megaliths in Trouble",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=165618",
+   "modarchive_id": 165618,
+   "size": 1921724
+  },
+  {
+   "file": "Pip Malt/pip-boilingdeals.it",
+   "title": "Boiling Deals",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=165660",
+   "modarchive_id": 165660,
+   "size": 2274639
+  },
+  {
+   "file": "Pip Malt/pip-winterinpipia.it",
+   "title": "Winter in Pipia",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=165791",
+   "modarchive_id": 165791,
+   "size": 2925285
+  },
+  {
+   "file": "Pip Malt/pip-theaardvarkdance.it",
+   "title": "The Aardvark Dance",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=165878",
+   "modarchive_id": 165878,
+   "size": 451631
+  },
+  {
+   "file": "Pip Malt/pip-frederickjimson.it",
+   "title": "Frederick Jimson",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=166056",
+   "modarchive_id": 166056,
+   "size": 765950
+  },
+  {
+   "file": "Pip Malt/pip-chewable.it",
+   "title": "Chewable",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=166074",
+   "modarchive_id": 166074,
+   "size": 2718048
+  },
+  {
+   "file": "Pip Malt/pip-constellation.it",
+   "title": "Constellation",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=166302",
+   "modarchive_id": 166302,
+   "size": 2839069
+  },
+  {
+   "file": "Pip Malt/pip-hithere.it",
+   "title": "Hi There",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=166305",
+   "modarchive_id": 166305,
+   "size": 878092
+  },
+  {
+   "file": "MiX/use-drgl.s3m",
+   "title": "Dragon&#039;s Lair Remix",
+   "artist": "MiX",
+   "format": "s3m",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=166395",
+   "modarchive_id": 166395,
+   "size": 16096
+  },
+  {
+   "file": "Pip Malt/pip-bulldogge.it",
+   "title": "Bulldogge",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=166421",
+   "modarchive_id": 166421,
+   "size": 2469660
+  },
+  {
+   "file": "Pip Malt/pip-somethinggreathappened.it",
+   "title": "Something Great Happened",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=166422",
+   "modarchive_id": 166422,
+   "size": 33618
+  },
+  {
+   "file": "Pip Malt/pip-misunderestimation.it",
+   "title": "Misunderestimation",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=166499",
+   "modarchive_id": 166499,
+   "size": 763724
+  },
+  {
+   "file": "Pip Malt/pip-jellybeanwithdrawal.it",
+   "title": "Jelly Bean Withdrawal",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=166500",
+   "modarchive_id": 166500,
+   "size": 634805
+  },
+  {
+   "file": "Pip Malt/pip-hannibaugh.it",
+   "title": "Hannibaugh",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=166521",
+   "modarchive_id": 166521,
+   "size": 730176
+  },
+  {
+   "file": "Pip Malt/pip-overthere.it",
+   "title": "Over There",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=166522",
+   "modarchive_id": 166522,
+   "size": 1378220
+  },
+  {
+   "file": "Pip Malt/pip-ruby.it",
+   "title": "Ruby",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=166557",
+   "modarchive_id": 166557,
+   "size": 1013882
+  },
+  {
+   "file": "Pip Malt/pip-compaction.it",
+   "title": "Compaction",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=166638",
+   "modarchive_id": 166638,
+   "size": 2378858
+  },
+  {
+   "file": "Pip Malt/pip-weasel.it",
+   "title": "Weasel",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=166839",
+   "modarchive_id": 166839,
+   "size": 928267
+  },
+  {
+   "file": "Pip Malt/pip-phony.it",
+   "title": "Phony",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=166840",
+   "modarchive_id": 166840,
+   "size": 1112730
+  },
+  {
+   "file": "Pip Malt/pip-senilefelines.it",
+   "title": "Senile Felines",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=166841",
+   "modarchive_id": 166841,
+   "size": 1256137
+  },
+  {
+   "file": "Pip Malt/pip-outofit.it",
+   "title": "Out of It",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=166846",
+   "modarchive_id": 166846,
+   "size": 1392931
+  },
+  {
+   "file": "Pip Malt/pip-prettybigstench.it",
+   "title": "Pretty Big Stench",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=166919",
+   "modarchive_id": 166919,
+   "size": 3323555
+  },
+  {
+   "file": "yantraboy/geniepipe.it",
+   "title": "City of Temples",
+   "artist": "yantraboy",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=166936",
+   "modarchive_id": 166936,
+   "size": 6208088
+  },
+  {
+   "file": "Pip Malt/pip-poshmitt.it",
+   "title": "Posh Mitt",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=166992",
+   "modarchive_id": 166992,
+   "size": 764835
+  },
+  {
+   "file": "Pip Malt/pip-lozengesandstuff.it",
+   "title": "Lozenges and Stuff",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=166998",
+   "modarchive_id": 166998,
+   "size": 1527254
+  },
+  {
+   "file": "Pip Malt/pip-totallyuncool.it",
+   "title": "Totally Uncool",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=167120",
+   "modarchive_id": 167120,
+   "size": 655989
+  },
+  {
+   "file": "Pip Malt/pip-ursusignoramus.it",
+   "title": "Ursus Ignoramus",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=167121",
+   "modarchive_id": 167121,
+   "size": 3140792
+  },
+  {
+   "file": "Pip Malt/pip-imadeamistake.it",
+   "title": "I Made a Mistake",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=167122",
+   "modarchive_id": 167122,
+   "size": 1340376
+  },
+  {
+   "file": "Pip Malt/pip-hornet.it",
+   "title": "Hornet",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=167452",
+   "modarchive_id": 167452,
+   "size": 677270
+  },
+  {
+   "file": "Pip Malt/pip-horizonapproaching.it",
+   "title": "Horizon Approaching",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=167453",
+   "modarchive_id": 167453,
+   "size": 1154428
+  },
+  {
+   "file": "Pip Malt/pip-additionaldiscomfort.it",
+   "title": "Additional Discomfort",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=167454",
+   "modarchive_id": 167454,
+   "size": 813536
+  },
+  {
+   "file": "Pip Malt/pip-majordisappointment.it",
+   "title": "Major Disappointment",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=167455",
+   "modarchive_id": 167455,
+   "size": 1861099
+  },
+  {
+   "file": "Pip Malt/pip-antlers.it",
+   "title": "Antlers",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=167456",
+   "modarchive_id": 167456,
+   "size": 1669865
+  },
+  {
+   "file": "null1024/humanitarius.xm",
+   "title": "humanitarius",
+   "artist": "null1024",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=167580",
+   "modarchive_id": 167580,
+   "size": 196694
+  },
+  {
+   "file": "Pip Malt/pip-trapdoorconnoisseur.it",
+   "title": "Trap-Door Connoisseur",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=167665",
+   "modarchive_id": 167665,
+   "size": 400520
+  },
+  {
+   "file": "Pip Malt/pip-thelamentofthepips.it",
+   "title": "The Lament of the Pips",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=167766",
+   "modarchive_id": 167766,
+   "size": 101295
+  },
+  {
+   "file": "Pip Malt/pip-dungeonsofsplendor.it",
+   "title": "Dungeons of Splendor",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=167789",
+   "modarchive_id": 167789,
+   "size": 2575574
+  },
+  {
+   "file": "Pip Malt/pip-cluelessmonkey.it",
+   "title": "Clueless Monkey",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=167917",
+   "modarchive_id": 167917,
+   "size": 30527
+  },
+  {
+   "file": "Pip Malt/pip-baconcookies.it",
+   "title": "Bacon Cookies",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=168132",
+   "modarchive_id": 168132,
+   "size": 1647038
+  },
+  {
+   "file": "Pip Malt/pip-awalkinthepark.it",
+   "title": "A Walk in the Park",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=168199",
+   "modarchive_id": 168199,
+   "size": 2016287
+  },
+  {
+   "file": "Pip Malt/pip-novelconcept.it",
+   "title": "Novel Concept",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=168367",
+   "modarchive_id": 168367,
+   "size": 408152
+  },
+  {
+   "file": "Pip Malt/pip-onceagain.it",
+   "title": "pip-onceagain.it",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=168615",
+   "modarchive_id": 168615,
+   "size": 1268794
+  },
+  {
+   "file": "Pip Malt/pip-cabezaloca.it",
+   "title": "Cabeza Loca",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=168616",
+   "modarchive_id": 168616,
+   "size": 1659325
+  },
+  {
+   "file": "Pip Malt/pip-volcanic.it",
+   "title": "Volcanic",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=168915",
+   "modarchive_id": 168915,
+   "size": 3665411
+  },
+  {
+   "file": "Pip Malt/pip-chipwreck.it",
+   "title": "Chipwreck",
+   "artist": "Pip Malt",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=168928",
+   "modarchive_id": 168928,
+   "size": 876650
+  },
+  {
+   "file": "null1024/system_of_balls.xm",
+   "title": "untitled",
+   "artist": "null1024",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=169394",
+   "modarchive_id": 169394,
+   "size": 23690
+  },
+  {
+   "file": "Sample Damage/end_of_medium.xm",
+   "title": "End Of Medium",
+   "artist": "Sample Damage",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=169486",
+   "modarchive_id": 169486,
+   "size": 4357348
+  },
+  {
+   "file": "Zilly Mike/evil_minded.mod",
+   "title": "evil-minded",
+   "artist": "Zilly Mike",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=170000",
+   "modarchive_id": 170000,
+   "size": 119822
+  },
+  {
+   "file": "Zilly Mike/icebreaker.mod",
+   "title": "ice-breaker",
+   "artist": "Zilly Mike",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=170001",
+   "modarchive_id": 170001,
+   "size": 161646
+  },
+  {
+   "file": "Zilly Mike/once_is_not_enough.mod",
+   "title": "once is not enough",
+   "artist": "Zilly Mike",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=170002",
+   "modarchive_id": 170002,
+   "size": 277130
+  },
+  {
+   "file": "Zilly Mike/the_hunt_for_lars.mod",
+   "title": "the hunt for lars",
+   "artist": "Zilly Mike",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=170003",
+   "modarchive_id": 170003,
+   "size": 173330
+  },
+  {
+   "file": "RoninMastaFX/rmfx-senseofwrongv2.it",
+   "title": "A Sense of Wrong V2",
+   "artist": "RoninMastaFX",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=170165",
+   "modarchive_id": 170165,
+   "size": 1334286
+  },
+  {
+   "file": "null1024/kicking_it_powerful.xm",
+   "title": "kicking_it_powerful.xm",
+   "artist": "null1024",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=170242",
+   "modarchive_id": 170242,
+   "size": 1528959
+  },
+  {
+   "file": "LoneStarX/soronery.xm",
+   "title": "soronery.xm",
+   "artist": "LoneStarX",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=171610",
+   "modarchive_id": 171610,
+   "size": 307623
+  },
+  {
+   "file": "elPatrixF/partyrock.it",
+   "title": "Party Rock Anthem PXFV",
+   "artist": "elPatrixF",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=172608",
+   "modarchive_id": 172608,
+   "size": 332071
+  },
+  {
+   "file": "elPatrixF/ready4thegoodtimes8bit.it",
+   "title": "ready 4 the good times",
+   "artist": "elPatrixF",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=172609",
+   "modarchive_id": 172609,
+   "size": 82650
+  },
+  {
+   "file": "elPatrixF/likejagger8bit.it",
+   "title": "Moves like jagger 8bit",
+   "artist": "elPatrixF",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=172610",
+   "modarchive_id": 172610,
+   "size": 250974
+  },
+  {
+   "file": "elPatrixF/hijodelaluna8bit.it",
+   "title": "Hijo de la Luna 8BIT",
+   "artist": "elPatrixF",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=172611",
+   "modarchive_id": 172611,
+   "size": 82530
+  },
+  {
+   "file": "elPatrixF/navegacido.it",
+   "title": "Naveg\u00e5cido",
+   "artist": "elPatrixF",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=172619",
+   "modarchive_id": 172619,
+   "size": 71505
+  },
+  {
+   "file": "elPatrixF/fchp.it",
+   "title": "FCHP",
+   "artist": "elPatrixF",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=172620",
+   "modarchive_id": 172620,
+   "size": 112400
+  },
+  {
+   "file": "elPatrixF/elpatrixf-090909-2012_version.it",
+   "title": "090909 (2012)",
+   "artist": "elPatrixF",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=172742",
+   "modarchive_id": 172742,
+   "size": 318633
+  },
+  {
+   "file": "Thedinosaur/forestry.mod",
+   "title": "Forestry",
+   "artist": "Thedinosaur",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=172756",
+   "modarchive_id": 172756,
+   "size": 13412
+  },
+  {
+   "file": "Thedinosaur/pursuit.it",
+   "title": "untitled",
+   "artist": "Thedinosaur",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=173012",
+   "modarchive_id": 173012,
+   "size": 569391
+  },
+  {
+   "file": "elPatrixF/elpatrixf-ohyeah_wow.it",
+   "title": "elPatrixF - Oh yeah, wow",
+   "artist": "elPatrixF",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=173423",
+   "modarchive_id": 173423,
+   "size": 56485
+  },
+  {
+   "file": "elPatrixF/something_along_the_lines_of_tr3c3.it",
+   "title": "Sth along the lines of 13",
+   "artist": "elPatrixF",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=174850",
+   "modarchive_id": 174850,
+   "size": 134764
+  },
+  {
+   "file": "elPatrixF/fm7.it",
+   "title": "Fm7 (tracker-friendly)",
+   "artist": "elPatrixF",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=174856",
+   "modarchive_id": 174856,
+   "size": 459213
+  },
+  {
+   "file": "elPatrixF/pxf_flyby.it",
+   "title": "FLY BY",
+   "artist": "elPatrixF",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=175381",
+   "modarchive_id": 175381,
+   "size": 421572
+  },
+  {
+   "file": "elPatrixF/pxf_glitch3.it",
+   "title": "Glitch 3 (Eliminator)",
+   "artist": "elPatrixF",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=175382",
+   "modarchive_id": 175382,
+   "size": 136635
+  },
+  {
+   "file": "elPatrixF/pxf_varicap.it",
+   "title": "Varicap",
+   "artist": "elPatrixF",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=175383",
+   "modarchive_id": 175383,
+   "size": 149152
+  },
+  {
+   "file": "elPatrixF/pxf_what4.it",
+   "title": "what4",
+   "artist": "elPatrixF",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=175384",
+   "modarchive_id": 175384,
+   "size": 121780
+  },
+  {
+   "file": "elPatrixF/pxf_squarevox.it",
+   "title": "Squarevox",
+   "artist": "elPatrixF",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=175472",
+   "modarchive_id": 175472,
+   "size": 96642
+  },
+  {
+   "file": "elPatrixF/pxf_unvelerollamadolibertad8bit.it",
+   "title": "1_velero_llamado_libertad",
+   "artist": "elPatrixF",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=175473",
+   "modarchive_id": 175473,
+   "size": 47003
+  },
+  {
+   "file": "elPatrixF/pxf_jacaranda8bit.it",
+   "title": "Cancion del Jacarand\u00e1",
+   "artist": "elPatrixF",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=175474",
+   "modarchive_id": 175474,
+   "size": 8365
+  },
+  {
+   "file": "elPatrixF/pxf_trenlechero8bit.it",
+   "title": "Tren Lechero 8BIT",
+   "artist": "elPatrixF",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=175490",
+   "modarchive_id": 175490,
+   "size": 20969
+  },
+  {
+   "file": "K. Jose/module76.s3m",
+   "title": "module76.s3m",
+   "artist": "K. Jose",
+   "format": "s3m",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=176443",
+   "modarchive_id": 176443,
+   "size": 473728
+  },
+  {
+   "file": "K. Jose/module77.it",
+   "title": "Unstable Seas",
+   "artist": "K. Jose",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=176444",
+   "modarchive_id": 176444,
+   "size": 169734
+  },
+  {
+   "file": "K. Jose/module78.it",
+   "title": "Fully Overcast",
+   "artist": "K. Jose",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=176446",
+   "modarchive_id": 176446,
+   "size": 309949
+  },
+  {
+   "file": "K. Jose/kj_jose_-_pre-emptive_openings.it",
+   "title": "Pre-emptive Openings",
+   "artist": "K. Jose",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=176470",
+   "modarchive_id": 176470,
+   "size": 676251
+  },
+  {
+   "file": "K. Jose/kj_jose_-_instant_supression.it",
+   "title": "Instant Supression",
+   "artist": "K. Jose",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=176471",
+   "modarchive_id": 176471,
+   "size": 73951
+  },
+  {
+   "file": "K. Jose/kj_jose_-_spontaneous_initiation.it",
+   "title": "Spontaneous Initiation",
+   "artist": "K. Jose",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=176702",
+   "modarchive_id": 176702,
+   "size": 279325
+  },
+  {
+   "file": "elPatrixF/pxf_pnickies1.it",
+   "title": "Pnickies1",
+   "artist": "elPatrixF",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=177119",
+   "modarchive_id": 177119,
+   "size": 82310
+  },
+  {
+   "file": "Hicoleri v1/hicoleriv1_-_failing_wings.it",
+   "title": "Failing Wings",
+   "artist": "Hicoleri v1",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=177498",
+   "modarchive_id": 177498,
+   "size": 26051
+  },
+  {
+   "file": "K. Jose/kj_jose_-_its_been_a_year.it",
+   "title": "It&#039;s Been A Year",
+   "artist": "K. Jose",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=177599",
+   "modarchive_id": 177599,
+   "size": 5478669
+  },
+  {
+   "file": "K. Jose/kj_jose_-_defusing_before_it_blows.it",
+   "title": "Defusing Before It Blows",
+   "artist": "K. Jose",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=178267",
+   "modarchive_id": 178267,
+   "size": 2162819
+  },
+  {
+   "file": "elPatrixF/pxf_fingerslash_redux.it",
+   "title": "Fingerslash (Redux)",
+   "artist": "elPatrixF",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=178422",
+   "modarchive_id": 178422,
+   "size": 200254
+  },
+  {
+   "file": "meh/new.xm",
+   "title": "new.xm",
+   "artist": "meh",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=178743",
+   "modarchive_id": 178743,
+   "size": 1592517
+  },
+  {
+   "file": "elPatrixF/pxf_tunnelrunnerredux.it",
+   "title": "tunnel runner redux",
+   "artist": "elPatrixF",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179254",
+   "modarchive_id": 179254,
+   "size": 57825
+  },
+  {
+   "file": "elPatrixF/pxf_pluridimensionale2600.it",
+   "title": "Pluridimensionale",
+   "artist": "elPatrixF",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179255",
+   "modarchive_id": 179255,
+   "size": 46801
+  },
+  {
+   "file": "K. Jose/kj_jose_-_momentary_meditation.mod",
+   "title": "Momentary Meditation",
+   "artist": "K. Jose",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179532",
+   "modarchive_id": 179532,
+   "size": 10332
+  },
+  {
+   "file": "The GMC/thegmc_-_liberty.mod",
+   "title": "thegmc_-_liberty.mod",
+   "artist": "The GMC",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179584",
+   "modarchive_id": 179584,
+   "size": 311554
+  },
+  {
+   "file": "The GMC/thegmc_-_sitting_on_relaxa.mod",
+   "title": "Siting on relaxa",
+   "artist": "The GMC",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179585",
+   "modarchive_id": 179585,
+   "size": 361130
+  },
+  {
+   "file": "The GMC/thegmc_-_rhapsody_of_space.mod",
+   "title": "Raphsody of space",
+   "artist": "The GMC",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179586",
+   "modarchive_id": 179586,
+   "size": 211672
+  },
+  {
+   "file": "The GMC/thegmc_-_low_frequecy.mod",
+   "title": "Low frequency",
+   "artist": "The GMC",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179587",
+   "modarchive_id": 179587,
+   "size": 220194
+  },
+  {
+   "file": "The GMC/thegmc_-_go.mod",
+   "title": "Go  emergency",
+   "artist": "The GMC",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179588",
+   "modarchive_id": 179588,
+   "size": 283768
+  },
+  {
+   "file": "The GMC/thegmc_-_rave_plane.mod",
+   "title": "Rave Plane",
+   "artist": "The GMC",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179589",
+   "modarchive_id": 179589,
+   "size": 253536
+  },
+  {
+   "file": "The GMC/thegmc_-_storm.mod",
+   "title": "Storm",
+   "artist": "The GMC",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179590",
+   "modarchive_id": 179590,
+   "size": 252590
+  },
+  {
+   "file": "Anna-Mae/weeyee.xm",
+   "title": "Song 1",
+   "artist": "Anna-Mae",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=181397",
+   "modarchive_id": 181397,
+   "size": 182868
+  },
+  {
+   "file": "elPatrixF/pxf_protrck2.mod",
+   "title": "Melody",
+   "artist": "elPatrixF",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=181781",
+   "modarchive_id": 181781,
+   "size": 91378
+  },
+  {
+   "file": "Viva La Luna/vivalaluna-damla.mod",
+   "title": "vivalaluna-damla",
+   "artist": "Viva La Luna",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=182643",
+   "modarchive_id": 182643,
+   "size": 821770
+  },
+  {
+   "file": "James Lewis/therektafire_-_going_up.xm",
+   "title": "therektafire_-_going_up.xm",
+   "artist": "James Lewis",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=183119",
+   "modarchive_id": 183119,
+   "size": 550759
+  },
+  {
+   "file": "K. Jose/error418.it",
+   "title": "Error 418",
+   "artist": "K. Jose",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=185317",
+   "modarchive_id": 185317,
+   "size": 298944
+  },
+  {
+   "file": "Songerson/songerson_-_dog1.mod",
+   "title": "dog1",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=188864",
+   "modarchive_id": 188864,
+   "size": 75676
+  },
+  {
+   "file": "Songerson/songerson_-_dog2.mod",
+   "title": "dog2",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=188865",
+   "modarchive_id": 188865,
+   "size": 20200
+  },
+  {
+   "file": "Songerson/songerson_-_dog3.mod",
+   "title": "dog3",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=188866",
+   "modarchive_id": 188866,
+   "size": 63648
+  },
+  {
+   "file": "Songerson/songerson_-_dog4.mod",
+   "title": "dog4",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=188867",
+   "modarchive_id": 188867,
+   "size": 61722
+  },
+  {
+   "file": "Songerson/songerson_-_dog5.mod",
+   "title": "dog5",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=188868",
+   "modarchive_id": 188868,
+   "size": 54096
+  },
+  {
+   "file": "Songerson/songerson_-_dog6.mod",
+   "title": "dog6",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=188979",
+   "modarchive_id": 188979,
+   "size": 92292
+  },
+  {
+   "file": "Songerson/songerson_-_dog7.mod",
+   "title": "dog7",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=188980",
+   "modarchive_id": 188980,
+   "size": 73948
+  },
+  {
+   "file": "Songerson/songerson_-_dog8.mod",
+   "title": "dog8",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=188981",
+   "modarchive_id": 188981,
+   "size": 71458
+  },
+  {
+   "file": "Songerson/songerson_-_dog9.mod",
+   "title": "dog9",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=188982",
+   "modarchive_id": 188982,
+   "size": 95100
+  },
+  {
+   "file": "Songerson/songerson_-_dog10.mod",
+   "title": "dog10",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=188983",
+   "modarchive_id": 188983,
+   "size": 91842
+  },
+  {
+   "file": "Songerson/songerson_-_dog11.mod",
+   "title": "dog11",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=189089",
+   "modarchive_id": 189089,
+   "size": 66648
+  },
+  {
+   "file": "Songerson/songerson_-_dog12.mod",
+   "title": "dog12",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=189090",
+   "modarchive_id": 189090,
+   "size": 52918
+  },
+  {
+   "file": "Songerson/songerson_-_dog13.mod",
+   "title": "dog13",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=189091",
+   "modarchive_id": 189091,
+   "size": 67314
+  },
+  {
+   "file": "Songerson/songerson_-_dog14.mod",
+   "title": "dog14",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=189092",
+   "modarchive_id": 189092,
+   "size": 86100
+  },
+  {
+   "file": "Songerson/songerson_-_dog15.mod",
+   "title": "dog15",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=189093",
+   "modarchive_id": 189093,
+   "size": 117984
+  },
+  {
+   "file": "Songerson/songerson_-_dog16.mod",
+   "title": "dog16",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=189202",
+   "modarchive_id": 189202,
+   "size": 76596
+  },
+  {
+   "file": "Songerson/songerson_-_dog17.mod",
+   "title": "dog17",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=189203",
+   "modarchive_id": 189203,
+   "size": 71296
+  },
+  {
+   "file": "Songerson/songerson_-_dog18.mod",
+   "title": "dog18",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=189204",
+   "modarchive_id": 189204,
+   "size": 66870
+  },
+  {
+   "file": "Songerson/songerson_-_dog19.mod",
+   "title": "dog19",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=189205",
+   "modarchive_id": 189205,
+   "size": 53996
+  },
+  {
+   "file": "Songerson/songerson_-_dog20.mod",
+   "title": "dog20",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=189206",
+   "modarchive_id": 189206,
+   "size": 86200
+  },
+  {
+   "file": "Songerson/songerson_-_dog21.mod",
+   "title": "dog21",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=189302",
+   "modarchive_id": 189302,
+   "size": 39424
+  },
+  {
+   "file": "Songerson/songerson_-_dog22.mod",
+   "title": "dog22",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=189303",
+   "modarchive_id": 189303,
+   "size": 58124
+  },
+  {
+   "file": "Songerson/songerson_-_dog23.mod",
+   "title": "dog23",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=189304",
+   "modarchive_id": 189304,
+   "size": 44198
+  },
+  {
+   "file": "Songerson/songerson_-_dog24.mod",
+   "title": "dog24",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=189305",
+   "modarchive_id": 189305,
+   "size": 43528
+  },
+  {
+   "file": "Songerson/songerson_-_dog25.mod",
+   "title": "dog25",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=189306",
+   "modarchive_id": 189306,
+   "size": 42276
+  },
+  {
+   "file": "Songerson/songerson_-_dog26.mod",
+   "title": "dog26",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=189453",
+   "modarchive_id": 189453,
+   "size": 59532
+  },
+  {
+   "file": "Songerson/songerson_-_dog27.mod",
+   "title": "dog27",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=189454",
+   "modarchive_id": 189454,
+   "size": 81032
+  },
+  {
+   "file": "Songerson/songerson_-_dog28.mod",
+   "title": "dog28",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=189455",
+   "modarchive_id": 189455,
+   "size": 76198
+  },
+  {
+   "file": "Songerson/songerson_-_dog29.mod",
+   "title": "dog29",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=189456",
+   "modarchive_id": 189456,
+   "size": 142856
+  },
+  {
+   "file": "Songerson/songerson_-_dog30.mod",
+   "title": "dog30",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=189457",
+   "modarchive_id": 189457,
+   "size": 99662
+  },
+  {
+   "file": "Songerson/songerson_-_dog31.mod",
+   "title": "dog31",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=189544",
+   "modarchive_id": 189544,
+   "size": 69168
+  },
+  {
+   "file": "Songerson/songerson_-_dog32.mod",
+   "title": "dog32",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=189545",
+   "modarchive_id": 189545,
+   "size": 52024
+  },
+  {
+   "file": "Songerson/songerson_-_dog33.mod",
+   "title": "dog33",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=189546",
+   "modarchive_id": 189546,
+   "size": 63352
+  },
+  {
+   "file": "Songerson/songerson_-_dog34.mod",
+   "title": "dog34",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=189605",
+   "modarchive_id": 189605,
+   "size": 99844
+  },
+  {
+   "file": "Songerson/songerson_-_dog35.mod",
+   "title": "dog35",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=189606",
+   "modarchive_id": 189606,
+   "size": 80984
+  },
+  {
+   "file": "Songerson/songerson_-_dog36.mod",
+   "title": "dog36",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=189607",
+   "modarchive_id": 189607,
+   "size": 95724
+  },
+  {
+   "file": "Songerson/songerson_-_dog37.mod",
+   "title": "dog37",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=189673",
+   "modarchive_id": 189673,
+   "size": 56580
+  },
+  {
+   "file": "Songerson/songerson_-_dog38.mod",
+   "title": "dog38",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=189674",
+   "modarchive_id": 189674,
+   "size": 98922
+  },
+  {
+   "file": "Songerson/songerson_-_dog39.mod",
+   "title": "dog39",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=189675",
+   "modarchive_id": 189675,
+   "size": 85700
+  },
+  {
+   "file": "Songerson/songerson_-_dog40.mod",
+   "title": "dog40",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=189916",
+   "modarchive_id": 189916,
+   "size": 136872
+  },
+  {
+   "file": "Songerson/songerson_-_dog41.mod",
+   "title": "dog41",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=189917",
+   "modarchive_id": 189917,
+   "size": 55496
+  },
+  {
+   "file": "Songerson/songerson_-_dog42.mod",
+   "title": "dog42",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=189918",
+   "modarchive_id": 189918,
+   "size": 98572
+  },
+  {
+   "file": "Songerson/songerson_-_dog43.mod",
+   "title": "dog43",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=189974",
+   "modarchive_id": 189974,
+   "size": 66648
+  },
+  {
+   "file": "Songerson/songerson_-_dog44.mod",
+   "title": "dog44",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=189975",
+   "modarchive_id": 189975,
+   "size": 46420
+  },
+  {
+   "file": "Songerson/songerson_-_dog45.mod",
+   "title": "dog45",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=189976",
+   "modarchive_id": 189976,
+   "size": 149484
+  },
+  {
+   "file": "Songerson/songerson_-_dog46.mod",
+   "title": "dog46",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190019",
+   "modarchive_id": 190019,
+   "size": 67772
+  },
+  {
+   "file": "Songerson/songerson_-_dog47.mod",
+   "title": "dog47",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190020",
+   "modarchive_id": 190020,
+   "size": 69848
+  },
+  {
+   "file": "Songerson/songerson_-_dog48.mod",
+   "title": "dog48",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190021",
+   "modarchive_id": 190021,
+   "size": 59940
+  },
+  {
+   "file": "Songerson/songerson_-_dog49.mod",
+   "title": "dog49",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190022",
+   "modarchive_id": 190022,
+   "size": 82144
+  },
+  {
+   "file": "Songerson/songerson_-_dog50.mod",
+   "title": "dog50",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190023",
+   "modarchive_id": 190023,
+   "size": 64004
+  },
+  {
+   "file": "Songerson/songerson_-_dog51.mod",
+   "title": "dog51",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190100",
+   "modarchive_id": 190100,
+   "size": 58064
+  },
+  {
+   "file": "Songerson/songerson_-_dog52.mod",
+   "title": "dog52",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190101",
+   "modarchive_id": 190101,
+   "size": 98596
+  },
+  {
+   "file": "Songerson/songerson_-_dog53.mod",
+   "title": "dog53",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190102",
+   "modarchive_id": 190102,
+   "size": 71098
+  },
+  {
+   "file": "Songerson/songerson_-_dog54.mod",
+   "title": "dog54",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190103",
+   "modarchive_id": 190103,
+   "size": 68056
+  },
+  {
+   "file": "Songerson/songerson_-_dog55.mod",
+   "title": "dog55",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190104",
+   "modarchive_id": 190104,
+   "size": 53576
+  },
+  {
+   "file": "Songerson/songerson_-_dog56.mod",
+   "title": "dog56",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190139",
+   "modarchive_id": 190139,
+   "size": 95626
+  },
+  {
+   "file": "Songerson/songerson_-_dog57.mod",
+   "title": "dog57",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190140",
+   "modarchive_id": 190140,
+   "size": 70000
+  },
+  {
+   "file": "Songerson/songerson_-_dog58.mod",
+   "title": "dog58",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190141",
+   "modarchive_id": 190141,
+   "size": 71450
+  },
+  {
+   "file": "Songerson/songerson_-_dog59.mod",
+   "title": "dog59",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190142",
+   "modarchive_id": 190142,
+   "size": 44824
+  },
+  {
+   "file": "Songerson/songerson_-_dog60.mod",
+   "title": "dog60",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190143",
+   "modarchive_id": 190143,
+   "size": 49716
+  },
+  {
+   "file": "Songerson/songerson_-_dog61.mod",
+   "title": "dog61",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190261",
+   "modarchive_id": 190261,
+   "size": 95266
+  },
+  {
+   "file": "Songerson/songerson_-_dog62.mod",
+   "title": "dog62",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190262",
+   "modarchive_id": 190262,
+   "size": 38052
+  },
+  {
+   "file": "Songerson/songerson_-_dog63.mod",
+   "title": "dog63",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190263",
+   "modarchive_id": 190263,
+   "size": 63690
+  },
+  {
+   "file": "Songerson/songerson_-_dog64.mod",
+   "title": "dog64",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190264",
+   "modarchive_id": 190264,
+   "size": 57634
+  },
+  {
+   "file": "Songerson/songerson_-_dog65.mod",
+   "title": "dog65",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190265",
+   "modarchive_id": 190265,
+   "size": 77272
+  },
+  {
+   "file": "Songerson/songerson_-_dog66.mod",
+   "title": "dog66",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190333",
+   "modarchive_id": 190333,
+   "size": 78932
+  },
+  {
+   "file": "Songerson/songerson_-_dog67.mod",
+   "title": "dog67",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190339",
+   "modarchive_id": 190339,
+   "size": 51876
+  },
+  {
+   "file": "K. Jose/k_jose_-_sunshine.it",
+   "title": "Sunshine",
+   "artist": "K. Jose",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190340",
+   "modarchive_id": 190340,
+   "size": 2851579
+  },
+  {
+   "file": "Songerson/songerson_-_dog68.mod",
+   "title": "dog68",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190346",
+   "modarchive_id": 190346,
+   "size": 79424
+  },
+  {
+   "file": "Songerson/songerson_-_dog69.mod",
+   "title": "dog69",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190347",
+   "modarchive_id": 190347,
+   "size": 63270
+  },
+  {
+   "file": "Songerson/songerson_-_dog70.mod",
+   "title": "dog70",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190348",
+   "modarchive_id": 190348,
+   "size": 61684
+  },
+  {
+   "file": "Songerson/songerson_-_dog71.mod",
+   "title": "dog71",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190356",
+   "modarchive_id": 190356,
+   "size": 65796
+  },
+  {
+   "file": "Songerson/songerson_-_dog72.mod",
+   "title": "dog72",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190357",
+   "modarchive_id": 190357,
+   "size": 58164
+  },
+  {
+   "file": "Songerson/songerson_-_dog73.mod",
+   "title": "dog73",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190358",
+   "modarchive_id": 190358,
+   "size": 65892
+  },
+  {
+   "file": "Songerson/songerson_-_dog74.mod",
+   "title": "dog74",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190359",
+   "modarchive_id": 190359,
+   "size": 79496
+  },
+  {
+   "file": "Songerson/songerson_-_dog75.mod",
+   "title": "dog75",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190360",
+   "modarchive_id": 190360,
+   "size": 105282
+  },
+  {
+   "file": "Songerson/songerson_-_dog76.mod",
+   "title": "dog76",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190388",
+   "modarchive_id": 190388,
+   "size": 104696
+  },
+  {
+   "file": "Songerson/songerson_-_dog77.mod",
+   "title": "dog77",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190389",
+   "modarchive_id": 190389,
+   "size": 72488
+  },
+  {
+   "file": "Songerson/songerson_-_dog78.mod",
+   "title": "dog78",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190390",
+   "modarchive_id": 190390,
+   "size": 59878
+  },
+  {
+   "file": "Songerson/songerson_-_dog79.mod",
+   "title": "dog79",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190399",
+   "modarchive_id": 190399,
+   "size": 97616
+  },
+  {
+   "file": "Songerson/songerson_-_dog80.mod",
+   "title": "dog80",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190400",
+   "modarchive_id": 190400,
+   "size": 139696
+  },
+  {
+   "file": "Songerson/songerson_-_dog81.mod",
+   "title": "dog81",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190410",
+   "modarchive_id": 190410,
+   "size": 54928
+  },
+  {
+   "file": "Songerson/songerson_-_dog82.mod",
+   "title": "dog82",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190411",
+   "modarchive_id": 190411,
+   "size": 41576
+  },
+  {
+   "file": "Songerson/songerson_-_dog83.mod",
+   "title": "dog83",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190412",
+   "modarchive_id": 190412,
+   "size": 57728
+  },
+  {
+   "file": "Songerson/songerson_-_dog84.mod",
+   "title": "dog84",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190413",
+   "modarchive_id": 190413,
+   "size": 49428
+  },
+  {
+   "file": "Songerson/songerson_-_dog85.mod",
+   "title": "dog85",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190414",
+   "modarchive_id": 190414,
+   "size": 46952
+  },
+  {
+   "file": "Songerson/songerson_-_dog86.mod",
+   "title": "dog86",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190415",
+   "modarchive_id": 190415,
+   "size": 94080
+  },
+  {
+   "file": "Songerson/songerson_-_dog87.mod",
+   "title": "dog87",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190416",
+   "modarchive_id": 190416,
+   "size": 62004
+  },
+  {
+   "file": "Songerson/songerson_-_dog88.mod",
+   "title": "dog88",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190417",
+   "modarchive_id": 190417,
+   "size": 43080
+  },
+  {
+   "file": "Songerson/songerson_-_dog89.mod",
+   "title": "dog89",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190420",
+   "modarchive_id": 190420,
+   "size": 67028
+  },
+  {
+   "file": "Songerson/songerson_-_dog90.mod",
+   "title": "dog90",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190421",
+   "modarchive_id": 190421,
+   "size": 95552
+  },
+  {
+   "file": "Songerson/songerson_-_dog91.mod",
+   "title": "dog91",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190422",
+   "modarchive_id": 190422,
+   "size": 59576
+  },
+  {
+   "file": "Songerson/songerson_-_dog92.mod",
+   "title": "dog92",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190423",
+   "modarchive_id": 190423,
+   "size": 72492
+  },
+  {
+   "file": "Songerson/songerson_-_dog93.mod",
+   "title": "dog93",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190424",
+   "modarchive_id": 190424,
+   "size": 52552
+  },
+  {
+   "file": "Songerson/songerson_-_dog94.mod",
+   "title": "dog94",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190425",
+   "modarchive_id": 190425,
+   "size": 42004
+  },
+  {
+   "file": "Songerson/songerson_-_dog95.mod",
+   "title": "dog95",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190426",
+   "modarchive_id": 190426,
+   "size": 56776
+  },
+  {
+   "file": "Songerson/songerson_-_dog96.mod",
+   "title": "dog96",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190427",
+   "modarchive_id": 190427,
+   "size": 53076
+  },
+  {
+   "file": "Songerson/songerson_-_dog97.mod",
+   "title": "dog97",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190428",
+   "modarchive_id": 190428,
+   "size": 55352
+  },
+  {
+   "file": "Songerson/songerson_-_dog98.mod",
+   "title": "dog98",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190429",
+   "modarchive_id": 190429,
+   "size": 56580
+  },
+  {
+   "file": "Songerson/songerson_-_dog99.mod",
+   "title": "dog99",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190430",
+   "modarchive_id": 190430,
+   "size": 73840
+  },
+  {
+   "file": "Songerson/songerson_-_dog100.mod",
+   "title": "dog100",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190483",
+   "modarchive_id": 190483,
+   "size": 99046
+  },
+  {
+   "file": "Thedinosaur/tdnsr_-_highrise.it",
+   "title": "Highrise",
+   "artist": "Thedinosaur",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190713",
+   "modarchive_id": 190713,
+   "size": 57344
+  },
+  {
+   "file": "K. Jose/k_jose_-_playful_mornings.it",
+   "title": "Playful Mornings",
+   "artist": "K. Jose",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=191013",
+   "modarchive_id": 191013,
+   "size": 4496916
+  },
+  {
+   "file": "K. Jose/k_jose_-_cheerful.it",
+   "title": "Cheerful",
+   "artist": "K. Jose",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=191219",
+   "modarchive_id": 191219,
+   "size": 634321
+  },
+  {
+   "file": "Thedinosaur/tdnsr_-_meteor.it",
+   "title": "Meteor",
+   "artist": "Thedinosaur",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=191595",
+   "modarchive_id": 191595,
+   "size": 57336
+  },
+  {
+   "file": "K. Jose/k_jose_-_conga_tunes.it",
+   "title": "Conga Tunes",
+   "artist": "K. Jose",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=191694",
+   "modarchive_id": 191694,
+   "size": 571189
+  },
+  {
+   "file": "K. Jose/k_jose_-_fresh_bits.it",
+   "title": "Fresh Bits",
+   "artist": "K. Jose",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=191695",
+   "modarchive_id": 191695,
+   "size": 432349
+  },
+  {
+   "file": "aw24/markus6166_-_malicious.xm",
+   "title": "malicious",
+   "artist": "aw24",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=192003",
+   "modarchive_id": 192003,
+   "size": 416960
+  },
+  {
+   "file": "K. Jose/k_jose_-_satisfaccion.s3m",
+   "title": "Satisfaccion",
+   "artist": "K. Jose",
+   "format": "s3m",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=192015",
+   "modarchive_id": 192015,
+   "size": 337303
+  },
+  {
+   "file": "aw24/markus6166_-_electronic_2-off.xm",
+   "title": "markus6166_-_electronic_2-off.xm",
+   "artist": "aw24",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=192198",
+   "modarchive_id": 192198,
+   "size": 616362
+  },
+  {
+   "file": "K. Jose/k_jose_-_island_aura.it",
+   "title": "Island Aura",
+   "artist": "K. Jose",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=192409",
+   "modarchive_id": 192409,
+   "size": 421733
+  },
+  {
+   "file": "K. Jose/k_jose_-_casa.mod",
+   "title": "Casa",
+   "artist": "K. Jose",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=192912",
+   "modarchive_id": 192912,
+   "size": 71754
+  },
+  {
+   "file": "Thedinosaur/tdnsr_-_invoker.it",
+   "title": "Invoker",
+   "artist": "Thedinosaur",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=194055",
+   "modarchive_id": 194055,
+   "size": 110969
+  },
+  {
+   "file": "Thedinosaur/tdnsr_-_balladofbits.mptm",
+   "title": "Ballad of Bits",
+   "artist": "Thedinosaur",
+   "format": "mptm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=194459",
+   "modarchive_id": 194459,
+   "size": 35718
+  },
+  {
+   "file": "Ven Sope\u00f1a/ven_sopena_-_shutdown.xm",
+   "title": "shutdown",
+   "artist": "Ven Sope\u00f1a",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=195328",
+   "modarchive_id": 195328,
+   "size": 523944
+  },
+  {
+   "file": "Thedinosaur/tdnsr_-_soulsofnature.mptm",
+   "title": "Souls of Nature",
+   "artist": "Thedinosaur",
+   "format": "mptm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=195360",
+   "modarchive_id": 195360,
+   "size": 138303
+  },
+  {
+   "file": "Ven Sope\u00f1a/ven_sopena_-_halloween.xm",
+   "title": "Halloween",
+   "artist": "Ven Sope\u00f1a",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=196065",
+   "modarchive_id": 196065,
+   "size": 99179
+  },
+  {
+   "file": "K. Jose/k_jose_-_pueblo_alegre.it",
+   "title": "Pueblo Alegre",
+   "artist": "K. Jose",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=196624",
+   "modarchive_id": 196624,
+   "size": 562823
+  },
+  {
+   "file": "PotaJoe/potajoe_-bitcrushed_boogie.mod",
+   "title": "Bitcrushed Boogie",
+   "artist": "PotaJoe",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=196919",
+   "modarchive_id": 196919,
+   "size": 62320
+  },
+  {
+   "file": "Thedinosaur/tdnsr_-_drizzly_sunday.mptm",
+   "title": "Drizzly Sunday",
+   "artist": "Thedinosaur",
+   "format": "mptm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=197420",
+   "modarchive_id": 197420,
+   "size": 29302
+  },
+  {
+   "file": "Newtined/psychedelioobedeebi.mod",
+   "title": "psychedelioobedeebi",
+   "artist": "Newtined",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=201248",
+   "modarchive_id": 201248,
+   "size": 175556
+  },
+  {
+   "file": "Newtined/stereo_pcm.mod",
+   "title": "stereo pcm",
+   "artist": "Newtined",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=201272",
+   "modarchive_id": 201272,
+   "size": 22532
+  },
+  {
+   "file": "Newtined/newtined_-_mule.mod",
+   "title": "m.u.l.e (10k)",
+   "artist": "Newtined",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=201333",
+   "modarchive_id": 201333,
+   "size": 10092
+  },
+  {
+   "file": "RepellantMold/s3dr_-_charta.xm",
+   "title": "S3DR - Charta",
+   "artist": "RepellantMold",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=202131",
+   "modarchive_id": 202131,
+   "size": 74260
+  },
+  {
+   "file": "Dawud Madmaze/heidi11_edit.xm",
+   "title": "Heidi #11 (Edit)",
+   "artist": "Dawud Madmaze",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=202273",
+   "modarchive_id": 202273,
+   "size": 72317
+  },
+  {
+   "file": "congusbongus/system_daemon.xm",
+   "title": "System Daemon",
+   "artist": "congusbongus",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=203079",
+   "modarchive_id": 203079,
+   "size": 1020610
+  },
+  {
+   "file": "congusbongus/null_function.xm",
+   "title": "Null Function",
+   "artist": "congusbongus",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=203706",
+   "modarchive_id": 203706,
+   "size": 761648
+  },
+  {
+   "file": "RepellantMold/s3dr_-_sparta_moplu_base.mod",
+   "title": "Sparta Moplu Base",
+   "artist": "RepellantMold",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=205531",
+   "modarchive_id": 205531,
+   "size": 470542
+  },
+  {
+   "file": "fuzion_mixer/fuzion_mixer_-_tunnel_vision.it",
+   "title": "Tunnel Vision       [tqc]",
+   "artist": "fuzion_mixer",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=205660",
+   "modarchive_id": 205660,
+   "size": 2619479
+  },
+  {
+   "file": "Platonist/lunari_-_the_lightkeeper.it",
+   "title": "The Lightkeeper   lun^tqc",
+   "artist": "Platonist",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=206251",
+   "modarchive_id": 206251,
+   "size": 5355730
+  },
+  {
+   "file": "fuzion_mixer/fuzion_mixer_-_tribal_instinct.it",
+   "title": "Tribal Instinct   fuz^tqc",
+   "artist": "fuzion_mixer",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=207228",
+   "modarchive_id": 207228,
+   "size": 3016904
+  },
+  {
+   "file": "jquiroz/jquiroz_-_mptp01.mptm",
+   "title": "MPT Project 01",
+   "artist": "jquiroz",
+   "format": "mptm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=208790",
+   "modarchive_id": 208790,
+   "size": 137032
+  },
+  {
+   "file": "Sampleman (Amiga music)/sampleman_nb_mix_3.mod",
+   "title": "nb mix 3",
+   "artist": "Sampleman (Amiga music)",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=208950",
+   "modarchive_id": 208950,
+   "size": 177686
+  },
+  {
+   "file": "K. Jose/k_jose_-_playmates.it",
+   "title": "Playmates",
+   "artist": "K. Jose",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=209391",
+   "modarchive_id": 209391,
+   "size": 368096
+  },
+  {
+   "file": "The Goofy-Mouse/tgm_bozz.xm",
+   "title": "Gustavo Pringles",
+   "artist": "The Goofy-Mouse",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=209396",
+   "modarchive_id": 209396,
+   "size": 2956369
+  },
+  {
+   "file": "The Goofy-Mouse/tgm_no_coff.mod",
+   "title": "No Coffee Today",
+   "artist": "The Goofy-Mouse",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=209435",
+   "modarchive_id": 209435,
+   "size": 240166
+  },
+  {
+   "file": "The Goofy-Mouse/tgm-triangle.xm",
+   "title": "tgm-triangle.xm",
+   "artist": "The Goofy-Mouse",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=209631",
+   "modarchive_id": 209631,
+   "size": 188910
+  },
+  {
+   "file": "Michael Washboard/michael_washboard_-_convenient_glitching.mod",
+   "title": "Convenient Glitching",
+   "artist": "Michael Washboard",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=209720",
+   "modarchive_id": 209720,
+   "size": 692964
+  },
+  {
+   "file": "The Goofy-Mouse/tgm-whythisname.mod",
+   "title": "tgm-whythisname.mod",
+   "artist": "The Goofy-Mouse",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=209746",
+   "modarchive_id": 209746,
+   "size": 316838
+  },
+  {
+   "file": "HayrthSmwehKhazz/khazz_uh-oh_rev0wip.xm",
+   "title": "khazz_uh-oh_rev0wip.xm",
+   "artist": "HayrthSmwehKhazz",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=210440",
+   "modarchive_id": 210440,
+   "size": 1711029
+  },
+  {
+   "file": "HayrthSmwehKhazz/khazz_uh-oh.xm",
+   "title": "Uh-oh",
+   "artist": "HayrthSmwehKhazz",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=210564",
+   "modarchive_id": 210564,
+   "size": 898461
+  },
+  {
+   "file": "fuzion_mixer/fuzion_mixer-platonist_-_in_this_world_feat_synx.it",
+   "title": "In This World (feat SYNX)",
+   "artist": "fuzion_mixer",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=210996",
+   "modarchive_id": 210996,
+   "size": 2633030
+  },
+  {
+   "file": "The Goofy-Mouse/tgm-paino_test.xm",
+   "title": "Alzheimer&#039;s Piano",
+   "artist": "The Goofy-Mouse",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=211035",
+   "modarchive_id": 211035,
+   "size": 2157698
+  },
+  {
+   "file": "The Goofy-Mouse/tgm-fat_pig.mod",
+   "title": "Fat Pig",
+   "artist": "The Goofy-Mouse",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=211274",
+   "modarchive_id": 211274,
+   "size": 663172
+  },
+  {
+   "file": "The Goofy-Mouse/tgm-frkytrkr01.xm",
+   "title": "Bruh &amp; Huh",
+   "artist": "The Goofy-Mouse",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=211335",
+   "modarchive_id": 211335,
+   "size": 1044997
+  },
+  {
+   "file": "The Goofy-Mouse/tgm-the_sun.xm",
+   "title": "The Sun Looks Green",
+   "artist": "The Goofy-Mouse",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=211341",
+   "modarchive_id": 211341,
+   "size": 617032
+  },
+  {
+   "file": "The Goofy-Mouse/tgm-weird_feeling.xm",
+   "title": "Weird Feeling",
+   "artist": "The Goofy-Mouse",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=211364",
+   "modarchive_id": 211364,
+   "size": 905699
+  },
+  {
+   "file": "M4kachu/m4kachu_-_superb_break.mod",
+   "title": "superb break",
+   "artist": "M4kachu",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=211834",
+   "modarchive_id": 211834,
+   "size": 104230
+  },
+  {
+   "file": "The Goofy-Mouse/tgm-what_1m.xm",
+   "title": "What am 1 Even Doing",
+   "artist": "The Goofy-Mouse",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=211853",
+   "modarchive_id": 211853,
+   "size": 199323
+  },
+  {
+   "file": "M4kachu/m4kachu_-_elektro.mod",
+   "title": "elektro",
+   "artist": "M4kachu",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=211865",
+   "modarchive_id": 211865,
+   "size": 148830
+  },
+  {
+   "file": "M4kachu/m4kachu_-_forged.s3m",
+   "title": "Forged",
+   "artist": "M4kachu",
+   "format": "s3m",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=211866",
+   "modarchive_id": 211866,
+   "size": 11232
+  },
+  {
+   "file": "M4kachu/m4kachu_-_hellyeah.mod",
+   "title": "hellyeah",
+   "artist": "M4kachu",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=211986",
+   "modarchive_id": 211986,
+   "size": 188154
+  },
+  {
+   "file": "The Goofy-Mouse/tgm-surprise.xm",
+   "title": "Surprise Yaoi",
+   "artist": "The Goofy-Mouse",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=212002",
+   "modarchive_id": 212002,
+   "size": 3114097
+  },
+  {
+   "file": "M4kachu/m4kachu_-_thats_a_short_tune.mod",
+   "title": "that&#039;s a short tune",
+   "artist": "M4kachu",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=212114",
+   "modarchive_id": 212114,
+   "size": 18624
+  },
+  {
+   "file": "The Goofy-Mouse/tgm-balmeranda_redux.mod",
+   "title": "Balmeranda *Redux*",
+   "artist": "The Goofy-Mouse",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=212144",
+   "modarchive_id": 212144,
+   "size": 711518
+  },
+  {
+   "file": "The Goofy-Mouse/tgm-day.xm",
+   "title": "Chiptune Of The Day",
+   "artist": "The Goofy-Mouse",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=212176",
+   "modarchive_id": 212176,
+   "size": 324850
+  },
+  {
+   "file": "The Goofy-Mouse/tgm-averni.xm",
+   "title": "Fiddle, A Fox",
+   "artist": "The Goofy-Mouse",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=212220",
+   "modarchive_id": 212220,
+   "size": 7841874
+  },
+  {
+   "file": "The Goofy-Mouse/tgm-little_mice.mod",
+   "title": "Little Mice",
+   "artist": "The Goofy-Mouse",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=212281",
+   "modarchive_id": 212281,
+   "size": 273848
+  },
+  {
+   "file": "M4kachu/m4kachu_-_dammit_triton.mod",
+   "title": "dammit triton",
+   "artist": "M4kachu",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=212346",
+   "modarchive_id": 212346,
+   "size": 64640
+  },
+  {
+   "file": "PotaJoe/potajoe_-_particleman.mod",
+   "title": "Particle Man",
+   "artist": "PotaJoe",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=212347",
+   "modarchive_id": 212347,
+   "size": 16222
+  },
+  {
+   "file": "The Goofy-Mouse/tgm-zoo01-birdy.mod",
+   "title": "Birdin&#039;",
+   "artist": "The Goofy-Mouse",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=212365",
+   "modarchive_id": 212365,
+   "size": 311778
+  },
+  {
+   "file": "The Goofy-Mouse/tgm-zoo02-elsd.mod",
+   "title": "LSD Elephant",
+   "artist": "The Goofy-Mouse",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=212407",
+   "modarchive_id": 212407,
+   "size": 238646
+  },
+  {
+   "file": "M4kachu/m4kachu_-_not_chiptune.xm",
+   "title": "not chiptune.",
+   "artist": "M4kachu",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=212452",
+   "modarchive_id": 212452,
+   "size": 24624
+  },
+  {
+   "file": "The Goofy-Mouse/tgm-how.xm",
+   "title": "How are thigs STG?",
+   "artist": "The Goofy-Mouse",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=212526",
+   "modarchive_id": 212526,
+   "size": 29261
+  },
+  {
+   "file": "M4kachu/m4kachu_-_actually_chiptune.mod",
+   "title": "actually chiptune",
+   "artist": "M4kachu",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=212567",
+   "modarchive_id": 212567,
+   "size": 17660
+  },
+  {
+   "file": "M4kachu/m4kachu_-_chiptune_rhapsody.mod",
+   "title": "chiptune rhapsody",
+   "artist": "M4kachu",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=212577",
+   "modarchive_id": 212577,
+   "size": 33394
+  },
+  {
+   "file": "The Goofy-Mouse/tgm-ges01-jungle.mod",
+   "title": "Lost In Da Jungle",
+   "artist": "The Goofy-Mouse",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=212582",
+   "modarchive_id": 212582,
+   "size": 209874
+  },
+  {
+   "file": "The Goofy-Mouse/tgm-zoo03-alone.mod",
+   "title": "Alone Kitty",
+   "artist": "The Goofy-Mouse",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=212615",
+   "modarchive_id": 212615,
+   "size": 543182
+  },
+  {
+   "file": "The Goofy-Mouse/tgm-tired.xm",
+   "title": "Tired Of It",
+   "artist": "The Goofy-Mouse",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=212674",
+   "modarchive_id": 212674,
+   "size": 4683
+  },
+  {
+   "file": "The Goofy-Mouse/tgm-ges02-trash.mod",
+   "title": "Trash-Men",
+   "artist": "The Goofy-Mouse",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=212675",
+   "modarchive_id": 212675,
+   "size": 451924
+  },
+  {
+   "file": "The Goofy-Mouse/tgm-ges00-map.mod",
+   "title": "Earth That Nothing",
+   "artist": "The Goofy-Mouse",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=212676",
+   "modarchive_id": 212676,
+   "size": 135218
+  },
+  {
+   "file": "M4kachu/m4s_chipgabber_-_m4kachu.it",
+   "title": "m4&#039;s_chipgabber",
+   "artist": "M4kachu",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=212725",
+   "modarchive_id": 212725,
+   "size": 13099
+  },
+  {
+   "file": "K. Jose/k_jose_-_un_tarde.it",
+   "title": "un tarde",
+   "artist": "K. Jose",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=212763",
+   "modarchive_id": 212763,
+   "size": 26955
+  },
+  {
+   "file": "M4kachu/m4kachu_-_midnight_chips.xm",
+   "title": "midnight chips",
+   "artist": "M4kachu",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=212895",
+   "modarchive_id": 212895,
+   "size": 87252
+  },
+  {
+   "file": "M4kachu/m4kachu_-_dead_raver.mod",
+   "title": "dead raver",
+   "artist": "M4kachu",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=213071",
+   "modarchive_id": 213071,
+   "size": 261760
+  },
+  {
+   "file": "M4kachu/m4kachu_-_submerged_in_space.xm",
+   "title": "Submerged in space",
+   "artist": "M4kachu",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=213150",
+   "modarchive_id": 213150,
+   "size": 327752
+  },
+  {
+   "file": "M4kachu/m4kachu_-_tiny_chip.mod",
+   "title": "tiny chip",
+   "artist": "M4kachu",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=213205",
+   "modarchive_id": 213205,
+   "size": 8166
+  },
+  {
+   "file": "M4kachu/m4kachu_-_avast_your_amiga.mod",
+   "title": "Avast your AMIGA",
+   "artist": "M4kachu",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=213260",
+   "modarchive_id": 213260,
+   "size": 59914
+  },
+  {
+   "file": "M4kachu/m4kachu_-_basic_revival.mod",
+   "title": "basic revival",
+   "artist": "M4kachu",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=213508",
+   "modarchive_id": 213508,
+   "size": 200796
+  },
+  {
+   "file": "TheNextElectron/tne_ct.it",
+   "title": "Cabin Theme",
+   "artist": "TheNextElectron",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=213764",
+   "modarchive_id": 213764,
+   "size": 13111
+  },
+  {
+   "file": "KuroFurtex/kurofurtex_-_cortanosis_invading.it",
+   "title": "Cortanosis Invading",
+   "artist": "KuroFurtex",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=213838",
+   "modarchive_id": 213838,
+   "size": 1752079
+  },
+  {
+   "file": "bonkmaykr/madarao_-_sex.mod",
+   "title": "Sex Education",
+   "artist": "bonkmaykr",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=213874",
+   "modarchive_id": 213874,
+   "size": 974328
+  },
+  {
+   "file": "The Goofy-Mouse/tgm-first_try.xm",
+   "title": "First Try",
+   "artist": "The Goofy-Mouse",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=213892",
+   "modarchive_id": 213892,
+   "size": 1130622
+  },
+  {
+   "file": "The Goofy-Mouse/tgm-walkdoway.xm",
+   "title": "Walk-Downway",
+   "artist": "The Goofy-Mouse",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=213893",
+   "modarchive_id": 213893,
+   "size": 306861
+  },
+  {
+   "file": "The Goofy-Mouse/tgm-lastoilet.mod",
+   "title": "The Last Toilet!",
+   "artist": "The Goofy-Mouse",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=213894",
+   "modarchive_id": 213894,
+   "size": 144066
+  },
+  {
+   "file": "The Goofy-Mouse/tgm-powpizreturn.xm",
+   "title": "Return Of Pow-Piz",
+   "artist": "The Goofy-Mouse",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=213895",
+   "modarchive_id": 213895,
+   "size": 724315
+  },
+  {
+   "file": "M4kachu/m4kachu_-_strike_it_back.mod",
+   "title": "strike it back",
+   "artist": "M4kachu",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=213899",
+   "modarchive_id": 213899,
+   "size": 97890
+  },
+  {
+   "file": "M4kachu/m4kachu_-_wicked_melody_party_version.it",
+   "title": "Wicked Melody!",
+   "artist": "M4kachu",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=214055",
+   "modarchive_id": 214055,
+   "size": 325315
+  },
+  {
+   "file": "The Goofy-Mouse/tgm-hy_op.xm",
+   "title": "Hy-oP",
+   "artist": "The Goofy-Mouse",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=214110",
+   "modarchive_id": 214110,
+   "size": 729133
+  },
+  {
+   "file": "The Goofy-Mouse/tgm-botb-drunklaus.xm",
+   "title": "claus&#039; drunk again",
+   "artist": "The Goofy-Mouse",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=214128",
+   "modarchive_id": 214128,
+   "size": 20006
+  },
+  {
+   "file": "M4kachu/dz-m4kachu_-_laststand2.mod",
+   "title": "laststand2",
+   "artist": "M4kachu",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=214385",
+   "modarchive_id": 214385,
+   "size": 166336
+  },
+  {
+   "file": "bonkmaykr/madarao_ctgp7mm.mptm",
+   "title": "ctgp7mm",
+   "artist": "bonkmaykr",
+   "format": "mptm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=214543",
+   "modarchive_id": 214543,
+   "size": 591043
+  },
+  {
+   "file": "M4kachu/m4kachu_-_chiptest1000.xm",
+   "title": "chiptest1000",
+   "artist": "M4kachu",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=214752",
+   "modarchive_id": 214752,
+   "size": 35140
+  },
+  {
+   "file": "M4kachu/m4kachu_-_wicked_melody_final_version.it",
+   "title": "Wicked Melody!",
+   "artist": "M4kachu",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=214815",
+   "modarchive_id": 214815,
+   "size": 381196
+  },
+  {
+   "file": "The Goofy-Mouse/tgm-borednoon.xm",
+   "title": "Bored Till Afternoon",
+   "artist": "The Goofy-Mouse",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=214888",
+   "modarchive_id": 214888,
+   "size": 607441
+  },
+  {
+   "file": "M4kachu/m4kachu_-_ultra_cloned.xm",
+   "title": "Ultra Cloned",
+   "artist": "M4kachu",
+   "format": "xm",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=214919",
+   "modarchive_id": 214919,
+   "size": 178234
+  },
+  {
+   "file": "M4kachu/xeniumspeedrun.mod",
+   "title": "speedrunedin20mins",
+   "artist": "M4kachu",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=214920",
+   "modarchive_id": 214920,
+   "size": 123286
+  },
+  {
+   "file": "M4kachu/m4kachu_-_chips!.mod",
+   "title": "chips!",
+   "artist": "M4kachu",
+   "format": "mod",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=215137",
+   "modarchive_id": 215137,
+   "size": 30974
+  },
+  {
+   "file": "iMakeMusic/flying_trees.it",
+   "title": "Flying Trees",
+   "artist": "iMakeMusic",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=215235",
+   "modarchive_id": 215235,
+   "size": 1523433
+  },
+  {
+   "file": "iMakeMusic/starfield.it",
+   "title": "Starfield",
+   "artist": "iMakeMusic",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=215256",
+   "modarchive_id": 215256,
+   "size": 4343065
+  },
+  {
+   "file": "fuzion_mixer/fuzion_mixer-lunari_-_the_next_station.it",
+   "title": "The Next Station",
+   "artist": "fuzion_mixer",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=215362",
+   "modarchive_id": 215362,
+   "size": 7900756
+  },
+  {
+   "file": "M4kachu/m4kachu_-_popcorn_with_butter.it",
+   "title": "Popcorn with Butter",
+   "artist": "M4kachu",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=215606",
+   "modarchive_id": 215606,
+   "size": 402647
+  },
+  {
+   "file": "M4kachu/m4kachu_-_chiprave.it",
+   "title": "CHIPRAVE!",
+   "artist": "M4kachu",
+   "format": "it",
+   "license": "CC-BY",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=215925",
+   "modarchive_id": 215925,
+   "size": 412782
+  },
+  {
+   "file": "BLuRry/grey_mist.s3m",
+   "title": "Grey Mist: CD",
+   "artist": "BLuRry",
+   "format": "s3m",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=71435",
+   "modarchive_id": 71435,
+   "size": 240948
+  },
+  {
+   "file": "BLuRry/out_of_control.s3m",
+   "title": "Out of control...",
+   "artist": "BLuRry",
+   "format": "s3m",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=72581",
+   "modarchive_id": 72581,
+   "size": 131400
+  },
+  {
+   "file": "BLuRry/out_with_a_vengeance.s3m",
+   "title": "Out with a vengeance...",
+   "artist": "BLuRry",
+   "format": "s3m",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=73281",
+   "modarchive_id": 73281,
+   "size": 562928
+  },
+  {
+   "file": "BLuRry/blurry_xmas_jam.xm",
+   "title": "BLuRry XMas Jam",
+   "artist": "BLuRry",
+   "format": "xm",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=139150",
+   "modarchive_id": 139150,
+   "size": 379927
+  },
+  {
+   "file": "BLuRry/the_spirit_of_mods.xm",
+   "title": "The Spirit of Mods",
+   "artist": "BLuRry",
+   "format": "xm",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=140283",
+   "modarchive_id": 140283,
+   "size": 317191
+  },
+  {
+   "file": "BLuRry/pumpbass.s3m",
+   "title": "Pump the bass...",
+   "artist": "BLuRry",
+   "format": "s3m",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=165492",
+   "modarchive_id": 165492,
+   "size": 178026
+  },
+  {
+   "file": "BLuRry/hohoho.s3m",
+   "title": "hohoho.s3m",
+   "artist": "BLuRry",
+   "format": "s3m",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=165496",
+   "modarchive_id": 165496,
+   "size": 415306
+  },
+  {
+   "file": "BLuRry/explore.mod",
+   "title": "Explore the sky",
+   "artist": "BLuRry",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=167145",
+   "modarchive_id": 167145,
+   "size": 88361
+  },
+  {
+   "file": "BLuRry/b-horizon.it",
+   "title": "Beyond the Horizon",
+   "artist": "BLuRry",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=167146",
+   "modarchive_id": 167146,
+   "size": 930312
+  },
+  {
+   "file": "BLuRry/blurry_pantheon.it",
+   "title": "BLuRry - Pantheon",
+   "artist": "BLuRry",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=167147",
+   "modarchive_id": 167147,
+   "size": 3370270
+  },
+  {
+   "file": "BLuRry/out.mtm",
+   "title": "Out of control...",
+   "artist": "BLuRry",
+   "format": "mtm",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=167168",
+   "modarchive_id": 167168,
+   "size": 132238
+  },
+  {
+   "file": "SoulDragon/gtb.xm",
+   "title": "Going to Battle",
+   "artist": "SoulDragon",
+   "format": "xm",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=167518",
+   "modarchive_id": 167518,
+   "size": 81473
+  },
+  {
+   "file": "haloflooder/windows_xplosion.it",
+   "title": "untitled",
+   "artist": "haloflooder",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=167817",
+   "modarchive_id": 167817,
+   "size": 683853
+  },
+  {
+   "file": "sage/69478-sage13.xm",
+   "title": "songe4",
+   "artist": "sage",
+   "format": "xm",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=168974",
+   "modarchive_id": 168974,
+   "size": 284069
+  },
+  {
+   "file": "sage/sage14.xm",
+   "title": "songe 5",
+   "artist": "sage",
+   "format": "xm",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=168975",
+   "modarchive_id": 168975,
+   "size": 507944
+  },
+  {
+   "file": "sage/sage09.xm",
+   "title": "save me short",
+   "artist": "sage",
+   "format": "xm",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=168984",
+   "modarchive_id": 168984,
+   "size": 1106092
+  },
+  {
+   "file": "cjxgm/contra_ed.xm",
+   "title": "Contra Ending",
+   "artist": "cjxgm",
+   "format": "xm",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=171048",
+   "modarchive_id": 171048,
+   "size": 12795
+  },
+  {
+   "file": "Alpha C/alpha_c_-_sky_warrior.it",
+   "title": "Sky Warrior",
+   "artist": "Alpha C",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=174166",
+   "modarchive_id": 174166,
+   "size": 171008
+  },
+  {
+   "file": "Alpha C/skylark.mod",
+   "title": "skylark",
+   "artist": "Alpha C",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=174503",
+   "modarchive_id": 174503,
+   "size": 166338
+  },
+  {
+   "file": "K. Jose/kj_jose_-_reinitiation.mod",
+   "title": "Reinitiation",
+   "artist": "K. Jose",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=176468",
+   "modarchive_id": 176468,
+   "size": 26952
+  },
+  {
+   "file": "K. Jose/kj_jose_-_peace_in_request.it",
+   "title": "Peace in Request",
+   "artist": "K. Jose",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=176703",
+   "modarchive_id": 176703,
+   "size": 12424
+  },
+  {
+   "file": "K. Jose/kj_jose_-_the_assasinator.it",
+   "title": "The Assasinator",
+   "artist": "K. Jose",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=176704",
+   "modarchive_id": 176704,
+   "size": 547533
+  },
+  {
+   "file": "Hicoleri v1/hicoleriv1_-_tranquil_skies.it",
+   "title": "Tranquil Skies",
+   "artist": "Hicoleri v1",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=178288",
+   "modarchive_id": 178288,
+   "size": 3980549
+  },
+  {
+   "file": "Hicoleri v1/hicoleriv1_-_tranquil_skies_revision_4.it",
+   "title": "Tranquil Skies",
+   "artist": "Hicoleri v1",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=178291",
+   "modarchive_id": 178291,
+   "size": 3981102
+  },
+  {
+   "file": "Hicoleri v1/hicoleriv1_-_tartaric_tablesauce.it",
+   "title": "Tartaric Tablesauce",
+   "artist": "Hicoleri v1",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=178566",
+   "modarchive_id": 178566,
+   "size": 124878
+  },
+  {
+   "file": "pixan/pixan_-_night_view_amsterdam.it",
+   "title": "Night View of Amsterdam",
+   "artist": "pixan",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179052",
+   "modarchive_id": 179052,
+   "size": 7946850
+  },
+  {
+   "file": "CHiPs/chips-mymoog04.mod",
+   "title": "MYMOOG&amp;ME CHIPS #04",
+   "artist": "CHiPs",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179442",
+   "modarchive_id": 179442,
+   "size": 59834
+  },
+  {
+   "file": "CHiPs/chips-classic8.mod",
+   "title": "CLASSIC (CHIPS)",
+   "artist": "CHiPs",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179443",
+   "modarchive_id": 179443,
+   "size": 161946
+  },
+  {
+   "file": "CHiPs/chips-space7.mod",
+   "title": "SPACE FROM CHIPS R7",
+   "artist": "CHiPs",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179444",
+   "modarchive_id": 179444,
+   "size": 111886
+  },
+  {
+   "file": "CHiPs/chips-metallo8.mod",
+   "title": "METALLO - CHIPS R8",
+   "artist": "CHiPs",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179445",
+   "modarchive_id": 179445,
+   "size": 94440
+  },
+  {
+   "file": "CHiPs/chips-kdance8.mod",
+   "title": "K-DANCE (CHIPS) R8",
+   "artist": "CHiPs",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179446",
+   "modarchive_id": 179446,
+   "size": 215908
+  },
+  {
+   "file": "CHiPs/chips-truc5.mod",
+   "title": "DANCE TRUC - CHIPS",
+   "artist": "CHiPs",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179447",
+   "modarchive_id": 179447,
+   "size": 119058
+  },
+  {
+   "file": "CHiPs/chips-pt30bzh.mod",
+   "title": "PT30-FOLK BREIZOU !",
+   "artist": "CHiPs",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179448",
+   "modarchive_id": 179448,
+   "size": 96196
+  },
+  {
+   "file": "CHiPs/chips-dejante2.mod",
+   "title": "DEJANTAGE (CHIPS)",
+   "artist": "CHiPs",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179449",
+   "modarchive_id": 179449,
+   "size": 65624
+  },
+  {
+   "file": "CHiPs/chips-bbp7.mod",
+   "title": "BYTE-BOAT-PARTY R7",
+   "artist": "CHiPs",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179450",
+   "modarchive_id": 179450,
+   "size": 101718
+  },
+  {
+   "file": "CHiPs/chips-o_yeah2.mod",
+   "title": "O YEAH !!! (CHIPS)",
+   "artist": "CHiPs",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179451",
+   "modarchive_id": 179451,
+   "size": 92850
+  },
+  {
+   "file": "CHiPs/chips-disco5.mod",
+   "title": "DISCO5.MOD",
+   "artist": "CHiPs",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179452",
+   "modarchive_id": 179452,
+   "size": 74014
+  },
+  {
+   "file": "CHiPs/chips-bizarre.mod",
+   "title": "BIZARRE.MOD",
+   "artist": "CHiPs",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179453",
+   "modarchive_id": 179453,
+   "size": 62402
+  },
+  {
+   "file": "CHiPs/chips-edcrfv.mod",
+   "title": "EDCRFV.MOD",
+   "artist": "CHiPs",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179454",
+   "modarchive_id": 179454,
+   "size": 64756
+  },
+  {
+   "file": "CHiPs/chips-boomboom.mod",
+   "title": "BOOM BOOM (CHIPS)",
+   "artist": "CHiPs",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179455",
+   "modarchive_id": 179455,
+   "size": 77554
+  },
+  {
+   "file": "Songerson/songerson_-_1_pattern.it",
+   "title": "1 pattern song",
+   "artist": "Songerson",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179468",
+   "modarchive_id": 179468,
+   "size": 283076
+  },
+  {
+   "file": "Songerson/sgs-sl02.mod",
+   "title": "short loop #2",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179469",
+   "modarchive_id": 179469,
+   "size": 32154
+  },
+  {
+   "file": "Songerson/sgs-dspa.mod",
+   "title": "deserted spaces (a)",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179470",
+   "modarchive_id": 179470,
+   "size": 45472
+  },
+  {
+   "file": "Songerson/sgs-sl05.mod",
+   "title": "short loop #5",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179471",
+   "modarchive_id": 179471,
+   "size": 30856
+  },
+  {
+   "file": "Songerson/songerson_-_lbmb.it",
+   "title": "Light blue music box",
+   "artist": "Songerson",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179472",
+   "modarchive_id": 179472,
+   "size": 624328
+  },
+  {
+   "file": "Songerson/sgs-mod.mod",
+   "title": "missed old days",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179473",
+   "modarchive_id": 179473,
+   "size": 84928
+  },
+  {
+   "file": "Songerson/sgs-mdst.mod",
+   "title": "marmodenturastendion",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179474",
+   "modarchive_id": 179474,
+   "size": 67588
+  },
+  {
+   "file": "Songerson/sgs-c306.mod",
+   "title": "code 306",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179475",
+   "modarchive_id": 179475,
+   "size": 53168
+  },
+  {
+   "file": "Songerson/sgs-sl08.mod",
+   "title": "short loop #8",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179476",
+   "modarchive_id": 179476,
+   "size": 47128
+  },
+  {
+   "file": "Songerson/sgs-sl04.mod",
+   "title": "short loop #4",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179477",
+   "modarchive_id": 179477,
+   "size": 40956
+  },
+  {
+   "file": "Songerson/sgs-rout.mod",
+   "title": "the route",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179478",
+   "modarchive_id": 179478,
+   "size": 156176
+  },
+  {
+   "file": "Songerson/sgs-sl10.mod",
+   "title": "short loop #10",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179485",
+   "modarchive_id": 179485,
+   "size": 46926
+  },
+  {
+   "file": "Songerson/sgs-sl01.mod",
+   "title": "short loop #1",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179486",
+   "modarchive_id": 179486,
+   "size": 47556
+  },
+  {
+   "file": "Songerson/sgs-sl07.mod",
+   "title": "short loop #7",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179487",
+   "modarchive_id": 179487,
+   "size": 39228
+  },
+  {
+   "file": "Songerson/sgs-dsp.mod",
+   "title": "deserted spaces",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179488",
+   "modarchive_id": 179488,
+   "size": 40772
+  },
+  {
+   "file": "Songerson/sgs-sl09.mod",
+   "title": "short loop #9",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179489",
+   "modarchive_id": 179489,
+   "size": 56826
+  },
+  {
+   "file": "Songerson/sgs-sl12.mod",
+   "title": "short loop #12",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179490",
+   "modarchive_id": 179490,
+   "size": 55026
+  },
+  {
+   "file": "Songerson/sgs-sl03.mod",
+   "title": "short loop #3",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179491",
+   "modarchive_id": 179491,
+   "size": 30156
+  },
+  {
+   "file": "Songerson/songerson_-_quarter.it",
+   "title": "Quarter",
+   "artist": "Songerson",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179492",
+   "modarchive_id": 179492,
+   "size": 1958784
+  },
+  {
+   "file": "Songerson/sgs-sl06.mod",
+   "title": "short loop #6",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179493",
+   "modarchive_id": 179493,
+   "size": 40556
+  },
+  {
+   "file": "Songerson/sgs-sl11.mod",
+   "title": "short loop #11",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179494",
+   "modarchive_id": 179494,
+   "size": 47528
+  },
+  {
+   "file": "Songerson/songerson_-_1911.it",
+   "title": "1911",
+   "artist": "Songerson",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179495",
+   "modarchive_id": 179495,
+   "size": 1854868
+  },
+  {
+   "file": "Songerson/sgs-inv.mod",
+   "title": "investigation",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179567",
+   "modarchive_id": 179567,
+   "size": 77812
+  },
+  {
+   "file": "Songerson/sgs-mem.mod",
+   "title": "memoria",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179674",
+   "modarchive_id": 179674,
+   "size": 100010
+  },
+  {
+   "file": "Songerson/sgs-usls.mod",
+   "title": "useless thing",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179772",
+   "modarchive_id": 179772,
+   "size": 40824
+  },
+  {
+   "file": "Songerson/sgs-usfl.mod",
+   "title": "useful thing",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179773",
+   "modarchive_id": 179773,
+   "size": 119390
+  },
+  {
+   "file": "Songerson/sgs-in01.mod",
+   "title": "inspiration #1",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179892",
+   "modarchive_id": 179892,
+   "size": 134316
+  },
+  {
+   "file": "Songerson/sgs-in02.mod",
+   "title": "inspiration #2",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179901",
+   "modarchive_id": 179901,
+   "size": 122582
+  },
+  {
+   "file": "Songerson/sgs-in03.mod",
+   "title": "inspiration #3",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179924",
+   "modarchive_id": 179924,
+   "size": 168068
+  },
+  {
+   "file": "Songerson/sgs-in04.mod",
+   "title": "inspiration #4",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179970",
+   "modarchive_id": 179970,
+   "size": 120454
+  },
+  {
+   "file": "Songerson/sgs-in05.mod",
+   "title": "inspiration #5",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=179996",
+   "modarchive_id": 179996,
+   "size": 87794
+  },
+  {
+   "file": "Songerson/sgs-rt01.mod",
+   "title": "retro #1",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=180065",
+   "modarchive_id": 180065,
+   "size": 74288
+  },
+  {
+   "file": "Songerson/sgs-rt02.mod",
+   "title": "retro #2",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=180119",
+   "modarchive_id": 180119,
+   "size": 116608
+  },
+  {
+   "file": "Songerson/sgs-rt03.mod",
+   "title": "retro #3",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=180136",
+   "modarchive_id": 180136,
+   "size": 62272
+  },
+  {
+   "file": "Songerson/sgs-rt04.mod",
+   "title": "retro #4",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=180159",
+   "modarchive_id": 180159,
+   "size": 78344
+  },
+  {
+   "file": "Songerson/sgs-val.mod",
+   "title": "values",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=180169",
+   "modarchive_id": 180169,
+   "size": 157424
+  },
+  {
+   "file": "Songerson/sgs-bd.mod",
+   "title": "blue door",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=180255",
+   "modarchive_id": 180255,
+   "size": 109340
+  },
+  {
+   "file": "Songerson/sgs-crlz.mod",
+   "title": "carefree laziness",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=180403",
+   "modarchive_id": 180403,
+   "size": 147184
+  },
+  {
+   "file": "Songerson/sgs-proc.mod",
+   "title": "process",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=180449",
+   "modarchive_id": 180449,
+   "size": 121496
+  },
+  {
+   "file": "Songerson/sgs-tran.mod",
+   "title": "transliteration",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=180520",
+   "modarchive_id": 180520,
+   "size": 117242
+  },
+  {
+   "file": "Songerson/sgs-wv.mod",
+   "title": "worldview",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=180664",
+   "modarchive_id": 180664,
+   "size": 163144
+  },
+  {
+   "file": "Songerson/sgs-in06.mod",
+   "title": "inspiration #6",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=180746",
+   "modarchive_id": 180746,
+   "size": 133422
+  },
+  {
+   "file": "Songerson/songerson_-_cyclicity.it",
+   "title": "Cyclicity",
+   "artist": "Songerson",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=181049",
+   "modarchive_id": 181049,
+   "size": 2784426
+  },
+  {
+   "file": "Songerson/sgs-excl.mod",
+   "title": "exclusion",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=181077",
+   "modarchive_id": 181077,
+   "size": 90704
+  },
+  {
+   "file": "Songerson/songerson_-_in_the_open.it",
+   "title": "In the open",
+   "artist": "Songerson",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=181156",
+   "modarchive_id": 181156,
+   "size": 4282374
+  },
+  {
+   "file": "Songerson/sgs-gras.mod",
+   "title": "grasshopper",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=181172",
+   "modarchive_id": 181172,
+   "size": 90520
+  },
+  {
+   "file": "Songerson/songerson_-_half.it",
+   "title": "Half",
+   "artist": "Songerson",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=181383",
+   "modarchive_id": 181383,
+   "size": 1955724
+  },
+  {
+   "file": "Songerson/sgs-road.mod",
+   "title": "roadrunner",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=181400",
+   "modarchive_id": 181400,
+   "size": 70358
+  },
+  {
+   "file": "Songerson/songerson_-_e_equals_mi.it",
+   "title": "E equals mi",
+   "artist": "Songerson",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=181430",
+   "modarchive_id": 181430,
+   "size": 1547251
+  },
+  {
+   "file": "Songerson/sgs-trls.mod",
+   "title": "tirelessness",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=181431",
+   "modarchive_id": 181431,
+   "size": 101782
+  },
+  {
+   "file": "Songerson/songerson_-_composure.it",
+   "title": "Composure",
+   "artist": "Songerson",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=181454",
+   "modarchive_id": 181454,
+   "size": 3567851
+  },
+  {
+   "file": "Songerson/sgs-aoa.mod",
+   "title": "apple of apathy",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=181514",
+   "modarchive_id": 181514,
+   "size": 144340
+  },
+  {
+   "file": "Songerson/songerson_-_time_of.it",
+   "title": "Time of choices",
+   "artist": "Songerson",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=181841",
+   "modarchive_id": 181841,
+   "size": 2080821
+  },
+  {
+   "file": "Songerson/songerson_-_accidentals.it",
+   "title": "Accidentals",
+   "artist": "Songerson",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=181974",
+   "modarchive_id": 181974,
+   "size": 684899
+  },
+  {
+   "file": "Songerson/songerson_-_power_of.it",
+   "title": "Power of chords",
+   "artist": "Songerson",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=182071",
+   "modarchive_id": 182071,
+   "size": 3243182
+  },
+  {
+   "file": "Songerson/songerson_-_cameras.it",
+   "title": "Cameras",
+   "artist": "Songerson",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=182093",
+   "modarchive_id": 182093,
+   "size": 888383
+  },
+  {
+   "file": "Songerson/sgs-tbm.mod",
+   "title": "the big mistake",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=182186",
+   "modarchive_id": 182186,
+   "size": 158430
+  },
+  {
+   "file": "Songerson/songerson_-_bright_heat.it",
+   "title": "Bright heat",
+   "artist": "Songerson",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=183308",
+   "modarchive_id": 183308,
+   "size": 1479947
+  },
+  {
+   "file": "Songerson/songerson_-_overused_chords.it",
+   "title": "Overused chords",
+   "artist": "Songerson",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=183324",
+   "modarchive_id": 183324,
+   "size": 901195
+  },
+  {
+   "file": "Songerson/songerson_-_harmony.it",
+   "title": "Harmony",
+   "artist": "Songerson",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=183385",
+   "modarchive_id": 183385,
+   "size": 1293416
+  },
+  {
+   "file": "Songerson/songerson_-_literally.it",
+   "title": "Literally",
+   "artist": "Songerson",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=183602",
+   "modarchive_id": 183602,
+   "size": 947772
+  },
+  {
+   "file": "Songerson/sgs-gn.mod",
+   "title": "grey nightmare",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=183638",
+   "modarchive_id": 183638,
+   "size": 152834
+  },
+  {
+   "file": "Songerson/songerson_-_remembering_old_days.it",
+   "title": "Remembering old days",
+   "artist": "Songerson",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=183658",
+   "modarchive_id": 183658,
+   "size": 1604577
+  },
+  {
+   "file": "Songerson/songerson_-_independent_of_all.it",
+   "title": "Independent of all",
+   "artist": "Songerson",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=183680",
+   "modarchive_id": 183680,
+   "size": 868930
+  },
+  {
+   "file": "Songerson/songerson_-_hit_parade.it",
+   "title": "Hit parade",
+   "artist": "Songerson",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=183970",
+   "modarchive_id": 183970,
+   "size": 1114933
+  },
+  {
+   "file": "Songerson/songerson_-_academical_madness.it",
+   "title": "Academical madness",
+   "artist": "Songerson",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=184053",
+   "modarchive_id": 184053,
+   "size": 656495
+  },
+  {
+   "file": "Songerson/sgs-rtow.mod",
+   "title": "radio tower",
+   "artist": "Songerson",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=184285",
+   "modarchive_id": 184285,
+   "size": 266596
+  },
+  {
+   "file": "Googie/galgox-materialphantasy.xm",
+   "title": "A Material Phantasy",
+   "artist": "Googie",
+   "format": "xm",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=185034",
+   "modarchive_id": 185034,
+   "size": 881990
+  },
+  {
+   "file": "Weeppiko Musix/weeppiko_musix_-_echoes_of_solitude.mptm",
+   "title": "Echoes of Solitude",
+   "artist": "Weeppiko Musix",
+   "format": "mptm",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=186498",
+   "modarchive_id": 186498,
+   "size": 1081967
+  },
+  {
+   "file": "Weeppiko Musix/weeppiko_musix_-_echoes_of_solitude_8bits.mptm",
+   "title": "Echoes of Solitude 8 Bits",
+   "artist": "Weeppiko Musix",
+   "format": "mptm",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=186499",
+   "modarchive_id": 186499,
+   "size": 151713
+  },
+  {
+   "file": "Weeppiko Musix/weeppiko_musix_-_fireflies_village.mptm",
+   "title": "Fireflies Village",
+   "artist": "Weeppiko Musix",
+   "format": "mptm",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=186500",
+   "modarchive_id": 186500,
+   "size": 236220
+  },
+  {
+   "file": "Weeppiko Musix/weeppiko_musix_-_hellish_revenge.mptm",
+   "title": "Hellish Revenge",
+   "artist": "Weeppiko Musix",
+   "format": "mptm",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=186501",
+   "modarchive_id": 186501,
+   "size": 109266
+  },
+  {
+   "file": "Weeppiko Musix/weeppiko_musix_-_were_fighting_again.mptm",
+   "title": "We&#039;re Fighting Again",
+   "artist": "Weeppiko Musix",
+   "format": "mptm",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=186502",
+   "modarchive_id": 186502,
+   "size": 1246577
+  },
+  {
+   "file": "AceOfSpadesProduc100/misanthrope.mptm",
+   "title": "misanthrope.mptm",
+   "artist": "AceOfSpadesProduc100",
+   "format": "mptm",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=188382",
+   "modarchive_id": 188382,
+   "size": 88229
+  },
+  {
+   "file": "AceOfSpadesProduc100/scuffle.mptm",
+   "title": "scuffle.mptm",
+   "artist": "AceOfSpadesProduc100",
+   "format": "mptm",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=188433",
+   "modarchive_id": 188433,
+   "size": 352742
+  },
+  {
+   "file": "K. Jose/k_jose_-_conga_jam.it",
+   "title": "Conga Jam",
+   "artist": "K. Jose",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=190791",
+   "modarchive_id": 190791,
+   "size": 4624812
+  },
+  {
+   "file": "RepellantMold/magniaccureyankee.mod",
+   "title": "magni. accrue yankee",
+   "artist": "RepellantMold",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=191587",
+   "modarchive_id": 191587,
+   "size": 117892
+  },
+  {
+   "file": "Songerson/songerson_-_contradictions.it",
+   "title": "Contradictions",
+   "artist": "Songerson",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=197091",
+   "modarchive_id": 197091,
+   "size": 4590518
+  },
+  {
+   "file": "Psirius/psirius_-_reminiscenze.xm",
+   "title": "Reminiscenze",
+   "artist": "Psirius",
+   "format": "xm",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=207036",
+   "modarchive_id": 207036,
+   "size": 1702548
+  },
+  {
+   "file": "RepellantMold/rm-voice.mod",
+   "title": "RM:voice",
+   "artist": "RepellantMold",
+   "format": "mod",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=207090",
+   "modarchive_id": 207090,
+   "size": 68694
+  },
+  {
+   "file": "Djego Flochs/djfl_-_u3u.it",
+   "title": "u3u",
+   "artist": "Djego Flochs",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=209144",
+   "modarchive_id": 209144,
+   "size": 10464
+  },
+  {
+   "file": "Rat Punk/rat_punk_-_tension.xm",
+   "title": "tension",
+   "artist": "Rat Punk",
+   "format": "xm",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=211496",
+   "modarchive_id": 211496,
+   "size": 4309082
+  },
+  {
+   "file": "Rat Punk/rat_punk_-_restart.xm",
+   "title": "restart",
+   "artist": "Rat Punk",
+   "format": "xm",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=211517",
+   "modarchive_id": 211517,
+   "size": 158957
+  },
+  {
+   "file": "Djego Flochs/djfl_-_i_chose_my_childhood.it",
+   "title": "I chose my childhood",
+   "artist": "Djego Flochs",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=211622",
+   "modarchive_id": 211622,
+   "size": 271291
+  },
+  {
+   "file": "Rat Punk/rat_punk_-_unreal.xm",
+   "title": "rat_punk_-_unreal.xm",
+   "artist": "Rat Punk",
+   "format": "xm",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=211724",
+   "modarchive_id": 211724,
+   "size": 5536129
+  },
+  {
+   "file": "Djego Flochs/djfl_-_huszonegy.it",
+   "title": "Huszonegy",
+   "artist": "Djego Flochs",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=212481",
+   "modarchive_id": 212481,
+   "size": 257598
+  },
+  {
+   "file": "Rat Punk/rat_punk_-_pulsing.xm",
+   "title": "pulsing",
+   "artist": "Rat Punk",
+   "format": "xm",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=212583",
+   "modarchive_id": 212583,
+   "size": 945046
+  },
+  {
+   "file": "Djego Flochs/djfl_-_a_huszonegy_eves_korom_lezarasa.it",
+   "title": "A 21 eves korom lezarasa",
+   "artist": "Djego Flochs",
+   "format": "it",
+   "license": "CC-BY-SA",
+   "modarchive_url": "https://modarchive.org/index.php?request=view_by_moduleid&query=215969",
+   "modarchive_id": 215969,
+   "size": 67012
   }
  ]
 }
